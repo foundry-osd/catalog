@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LenovoCatalog schemaVersion="1" generatedAtUtc="2026-11-30T12:29:36Z" category="DriverPack">
-  <Source catalogSha256="2911dc4bb7e9d2d2bac430f8794780a80a45848a8e1c9393491de876666391a2" uri="https://download.lenovo.com/cdrt/td/catalogv2.xml" catalogType="DriverPackCatalogXml" name="Lenovo DriverPack Catalog V2" />
-  <CatalogMetadata catalogVersion="1.0" modelCount="510" />
+<LenovoCatalog schemaVersion="1" generatedAtUtc="2026-12-01T20:02:04Z" category="DriverPack">
+  <Source catalogType="DriverPackCatalogXml" name="Lenovo DriverPack Catalog V2" uri="https://download.lenovo.com/cdrt/td/catalogv2.xml" catalogSha256="e21985e72d87f30b80cc40bb81624bb4e441cbf8bc059bfd1953f2effa9b91a6" />
+  <CatalogMetadata catalogVersion="1.0" modelCount="511" />
   <Items>
     <Item>
       <id>ThinkCentre M625Q|win10|1809|tc_m625q_w1064_1809_20190305.exe</id>
@@ -8246,30 +8246,30 @@
       <md5>e6ef191bd6ea982c5f0886ca9f81e6ab</md5>
     </Item>
     <Item>
-      <id>ThinkPad E14 Gen 7 Type 21SX 21SY|win11|24H2|tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202608.exe</id>
+      <id>ThinkPad E14 Gen 7 Type 21SX 21SY|win11|24H2|tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202610.exe</id>
       <model>ThinkPad E14 Gen 7 Type 21SX 21SY</model>
       <machineTypes>21SX,21SY</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>24H2</osVersion>
-      <releaseDate>2026-09-07</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202608.exe</downloadUrl>
-      <fileName>tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202608.exe</fileName>
-      <crc>5b3d3648f7bc72d4290f101823c05827099bd659b2d0a0170b42e3ef4a01c240</crc>
-      <md5>30e1c49a9036270a5f12ddeb2f57c605</md5>
+      <releaseDate>2026-11-20</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202610.exe</downloadUrl>
+      <fileName>tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202610.exe</fileName>
+      <crc>a24604980f6d365042a82e03ec0fdd7fb3e7eac0e0576c475254501ca81eea6b</crc>
+      <md5>b7a397ef46c2b89871e24ab9007e8216</md5>
     </Item>
     <Item>
-      <id>ThinkPad E14 Gen 7 Type 21SX 21SY|win11|25H2|tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202608.exe</id>
+      <id>ThinkPad E14 Gen 7 Type 21SX 21SY|win11|25H2|tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202610.exe</id>
       <model>ThinkPad E14 Gen 7 Type 21SX 21SY</model>
       <machineTypes>21SX,21SY</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>25H2</osVersion>
-      <releaseDate>2026-09-07</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202608.exe</downloadUrl>
-      <fileName>tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202608.exe</fileName>
-      <crc>5b3d3648f7bc72d4290f101823c05827099bd659b2d0a0170b42e3ef4a01c240</crc>
-      <md5>30e1c49a9036270a5f12ddeb2f57c605</md5>
+      <releaseDate>2026-11-20</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202610.exe</downloadUrl>
+      <fileName>tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202610.exe</fileName>
+      <crc>a24604980f6d365042a82e03ec0fdd7fb3e7eac0e0576c475254501ca81eea6b</crc>
+      <md5>b7a397ef46c2b89871e24ab9007e8216</md5>
     </Item>
     <Item>
       <id>ThinkPad E14 Gen 7 Type 21T0 21T1|win11|24H2|tp_e14gen7_e16gen3_21t0_21t1_21su_21st_amd_win11_202601.exe</id>
@@ -8298,56 +8298,56 @@
       <md5>bb35dff3f0689e6d934cdb3b609d9fbf</md5>
     </Item>
     <Item>
-      <id>ThinkPad E14 Gen 7 Type 21T9 21TA|win11|24H2|tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202608.exe</id>
+      <id>ThinkPad E14 Gen 7 Type 21T9 21TA|win11|24H2|tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202610.exe</id>
       <model>ThinkPad E14 Gen 7 Type 21T9 21TA</model>
       <machineTypes>21T9,21TA</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>24H2</osVersion>
-      <releaseDate>2026-09-08</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202608.exe</downloadUrl>
-      <fileName>tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202608.exe</fileName>
-      <crc>8c638e63cb60f0ceeeb747dd4f498769cc763cdaf7d204750ed2f02d9b8b6600</crc>
-      <md5>5629ef757e40b9b44a7fa57e7a95ef1f</md5>
+      <releaseDate>2026-11-18</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202610.exe</downloadUrl>
+      <fileName>tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202610.exe</fileName>
+      <crc>c202f81d938db275b9bd6675939dbc2f4883a64907a176f4373ab04ada411af8</crc>
+      <md5>59a96d664b1fe2b8060519dff686cae2</md5>
     </Item>
     <Item>
-      <id>ThinkPad E14 Gen 7 Type 21T9 21TA|win11|25H2|tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202608.exe</id>
+      <id>ThinkPad E14 Gen 7 Type 21T9 21TA|win11|25H2|tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202610.exe</id>
       <model>ThinkPad E14 Gen 7 Type 21T9 21TA</model>
       <machineTypes>21T9,21TA</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>25H2</osVersion>
-      <releaseDate>2026-09-08</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202608.exe</downloadUrl>
-      <fileName>tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202608.exe</fileName>
-      <crc>8c638e63cb60f0ceeeb747dd4f498769cc763cdaf7d204750ed2f02d9b8b6600</crc>
-      <md5>5629ef757e40b9b44a7fa57e7a95ef1f</md5>
+      <releaseDate>2026-11-18</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202610.exe</downloadUrl>
+      <fileName>tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202610.exe</fileName>
+      <crc>c202f81d938db275b9bd6675939dbc2f4883a64907a176f4373ab04ada411af8</crc>
+      <md5>59a96d664b1fe2b8060519dff686cae2</md5>
     </Item>
     <Item>
-      <id>ThinkPad E14 Gen 7 Type 21U2 21U3|win11|24H2|tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202608.exe</id>
+      <id>ThinkPad E14 Gen 7 Type 21U2 21U3|win11|24H2|tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202610.exe</id>
       <model>ThinkPad E14 Gen 7 Type 21U2 21U3</model>
       <machineTypes>21U2,21U3</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>24H2</osVersion>
-      <releaseDate>2026-09-10</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202608.exe</downloadUrl>
-      <fileName>tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202608.exe</fileName>
-      <crc>40e45303ac19b3e27047e8491be111a374ce089862e731c896116b86b988e3ae</crc>
-      <md5>2d019ee4148cd1762492df508abc9915</md5>
+      <releaseDate>2026-11-20</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202610.exe</downloadUrl>
+      <fileName>tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202610.exe</fileName>
+      <crc>77a42e5cd84ebe65506f13cb52b9fc3d4a9346c82ef79986861c8e0ff4e5062d</crc>
+      <md5>41105ec7681c128730fc60079279aa13</md5>
     </Item>
     <Item>
-      <id>ThinkPad E14 Gen 7 Type 21U2 21U3|win11|25H2|tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202608.exe</id>
+      <id>ThinkPad E14 Gen 7 Type 21U2 21U3|win11|25H2|tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202610.exe</id>
       <model>ThinkPad E14 Gen 7 Type 21U2 21U3</model>
       <machineTypes>21U2,21U3</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>25H2</osVersion>
-      <releaseDate>2026-09-10</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202608.exe</downloadUrl>
-      <fileName>tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202608.exe</fileName>
-      <crc>40e45303ac19b3e27047e8491be111a374ce089862e731c896116b86b988e3ae</crc>
-      <md5>2d019ee4148cd1762492df508abc9915</md5>
+      <releaseDate>2026-11-20</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202610.exe</downloadUrl>
+      <fileName>tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202610.exe</fileName>
+      <crc>77a42e5cd84ebe65506f13cb52b9fc3d4a9346c82ef79986861c8e0ff4e5062d</crc>
+      <md5>41105ec7681c128730fc60079279aa13</md5>
     </Item>
     <Item>
       <id>ThinkPad E14 Gen 8 Type 21Y2 21Y3|win11|25H2|tp_e14gen8_e16gen4_amd_win11_25h2_202604.exe</id>
@@ -9312,30 +9312,30 @@
       <md5>e6ef191bd6ea982c5f0886ca9f81e6ab</md5>
     </Item>
     <Item>
-      <id>ThinkPad E16 Gen 3 Type 21SR 21SS|win11|24H2|tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202608.exe</id>
+      <id>ThinkPad E16 Gen 3 Type 21SR 21SS|win11|24H2|tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202610.exe</id>
       <model>ThinkPad E16 Gen 3 Type 21SR 21SS</model>
       <machineTypes>21SR,21SS</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>24H2</osVersion>
-      <releaseDate>2026-09-07</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202608.exe</downloadUrl>
-      <fileName>tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202608.exe</fileName>
-      <crc>5b3d3648f7bc72d4290f101823c05827099bd659b2d0a0170b42e3ef4a01c240</crc>
-      <md5>30e1c49a9036270a5f12ddeb2f57c605</md5>
+      <releaseDate>2026-11-20</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202610.exe</downloadUrl>
+      <fileName>tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202610.exe</fileName>
+      <crc>a24604980f6d365042a82e03ec0fdd7fb3e7eac0e0576c475254501ca81eea6b</crc>
+      <md5>b7a397ef46c2b89871e24ab9007e8216</md5>
     </Item>
     <Item>
-      <id>ThinkPad E16 Gen 3 Type 21SR 21SS|win11|25H2|tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202608.exe</id>
+      <id>ThinkPad E16 Gen 3 Type 21SR 21SS|win11|25H2|tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202610.exe</id>
       <model>ThinkPad E16 Gen 3 Type 21SR 21SS</model>
       <machineTypes>21SR,21SS</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>25H2</osVersion>
-      <releaseDate>2026-09-07</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202608.exe</downloadUrl>
-      <fileName>tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202608.exe</fileName>
-      <crc>5b3d3648f7bc72d4290f101823c05827099bd659b2d0a0170b42e3ef4a01c240</crc>
-      <md5>30e1c49a9036270a5f12ddeb2f57c605</md5>
+      <releaseDate>2026-11-20</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202610.exe</downloadUrl>
+      <fileName>tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202610.exe</fileName>
+      <crc>a24604980f6d365042a82e03ec0fdd7fb3e7eac0e0576c475254501ca81eea6b</crc>
+      <md5>b7a397ef46c2b89871e24ab9007e8216</md5>
     </Item>
     <Item>
       <id>ThinkPad E16 Gen 3 Type 21st 21SU|win11|24H2|tp_e14gen7_e16gen3_21t0_21t1_21su_21st_amd_win11_202601.exe</id>
@@ -9364,56 +9364,56 @@
       <md5>bb35dff3f0689e6d934cdb3b609d9fbf</md5>
     </Item>
     <Item>
-      <id>ThinkPad E16 Gen 3 Type 21TF 21TG|win11|24H2|tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202608.exe</id>
+      <id>ThinkPad E16 Gen 3 Type 21TF 21TG|win11|24H2|tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202610.exe</id>
       <model>ThinkPad E16 Gen 3 Type 21TF 21TG</model>
       <machineTypes>21TF,21TG</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>24H2</osVersion>
-      <releaseDate>2026-09-08</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202608.exe</downloadUrl>
-      <fileName>tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202608.exe</fileName>
-      <crc>8c638e63cb60f0ceeeb747dd4f498769cc763cdaf7d204750ed2f02d9b8b6600</crc>
-      <md5>5629ef757e40b9b44a7fa57e7a95ef1f</md5>
+      <releaseDate>2026-11-18</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202610.exe</downloadUrl>
+      <fileName>tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202610.exe</fileName>
+      <crc>c202f81d938db275b9bd6675939dbc2f4883a64907a176f4373ab04ada411af8</crc>
+      <md5>59a96d664b1fe2b8060519dff686cae2</md5>
     </Item>
     <Item>
-      <id>ThinkPad E16 Gen 3 Type 21TF 21TG|win11|25H2|tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202608.exe</id>
+      <id>ThinkPad E16 Gen 3 Type 21TF 21TG|win11|25H2|tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202610.exe</id>
       <model>ThinkPad E16 Gen 3 Type 21TF 21TG</model>
       <machineTypes>21TF,21TG</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>25H2</osVersion>
-      <releaseDate>2026-09-08</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202608.exe</downloadUrl>
-      <fileName>tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202608.exe</fileName>
-      <crc>8c638e63cb60f0ceeeb747dd4f498769cc763cdaf7d204750ed2f02d9b8b6600</crc>
-      <md5>5629ef757e40b9b44a7fa57e7a95ef1f</md5>
+      <releaseDate>2026-11-18</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202610.exe</downloadUrl>
+      <fileName>tp_e14_g7_e16_g3_l14p_g6_mt21t9-ta-tf-tg-ub_w11_24h2_25h2_202610.exe</fileName>
+      <crc>c202f81d938db275b9bd6675939dbc2f4883a64907a176f4373ab04ada411af8</crc>
+      <md5>59a96d664b1fe2b8060519dff686cae2</md5>
     </Item>
     <Item>
-      <id>ThinkPad E16 Gen 3 Type 22AY 22B0|win11|24H2|tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202608.exe</id>
+      <id>ThinkPad E16 Gen 3 Type 22AY 22B0|win11|24H2|tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202610.exe</id>
       <model>ThinkPad E16 Gen 3 Type 22AY 22B0</model>
       <machineTypes>22AY,22B0</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>24H2</osVersion>
-      <releaseDate>2026-09-10</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202608.exe</downloadUrl>
-      <fileName>tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202608.exe</fileName>
-      <crc>40e45303ac19b3e27047e8491be111a374ce089862e731c896116b86b988e3ae</crc>
-      <md5>2d019ee4148cd1762492df508abc9915</md5>
+      <releaseDate>2026-11-20</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202610.exe</downloadUrl>
+      <fileName>tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202610.exe</fileName>
+      <crc>77a42e5cd84ebe65506f13cb52b9fc3d4a9346c82ef79986861c8e0ff4e5062d</crc>
+      <md5>41105ec7681c128730fc60079279aa13</md5>
     </Item>
     <Item>
-      <id>ThinkPad E16 Gen 3 Type 22AY 22B0|win11|25H2|tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202608.exe</id>
+      <id>ThinkPad E16 Gen 3 Type 22AY 22B0|win11|25H2|tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202610.exe</id>
       <model>ThinkPad E16 Gen 3 Type 22AY 22B0</model>
       <machineTypes>22AY,22B0</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>25H2</osVersion>
-      <releaseDate>2026-09-10</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202608.exe</downloadUrl>
-      <fileName>tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202608.exe</fileName>
-      <crc>40e45303ac19b3e27047e8491be111a374ce089862e731c896116b86b988e3ae</crc>
-      <md5>2d019ee4148cd1762492df508abc9915</md5>
+      <releaseDate>2026-11-20</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202610.exe</downloadUrl>
+      <fileName>tp_e14_g7_e16_g3_l14_g6_mt21u2_u3_22b0_ay_b1_w11_24h2_25h2_202610.exe</fileName>
+      <crc>77a42e5cd84ebe65506f13cb52b9fc3d4a9346c82ef79986861c8e0ff4e5062d</crc>
+      <md5>41105ec7681c128730fc60079279aa13</md5>
     </Item>
     <Item>
       <id>ThinkPad E16 Gen 4 Type 21Y4 21Y5|win11|25H2|tp_e14gen8_e16gen4_amd_win11_25h2_202604.exe</id>
@@ -9611,30 +9611,30 @@
       <md5>279b27e457050bdb3f6a1610bc31b35e</md5>
     </Item>
     <Item>
-      <id>ThinkPad L13 2 IN 1 Gen 7 Type 21XT 21XU|win11|24H2|tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_24h2_202609.exe</id>
+      <id>ThinkPad L13 2 IN 1 Gen 7 Type 21XT 21XU|win11|24H2|tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_24h2_202611.exe</id>
       <model>ThinkPad L13 2 IN 1 Gen 7 Type 21XT 21XU</model>
       <machineTypes>21XT,21XU</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>24H2</osVersion>
-      <releaseDate>2026-09-23</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_24h2_202609.exe</downloadUrl>
-      <fileName>tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_24h2_202609.exe</fileName>
-      <crc>805466d4b58fe50fe1d8b4f73e9a97fca8099365d99c608798588e70a4255675</crc>
-      <md5>fb306978152df25bb72d9c763fd727d5</md5>
+      <releaseDate>2026-11-24</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_24h2_202611.exe</downloadUrl>
+      <fileName>tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_24h2_202611.exe</fileName>
+      <crc>d784c632ee1a79a91b7dff27ae5cc049324ec0405b4d99b97b7a7c0e2ac5453e</crc>
+      <md5>bbe7456d4a21a13d40f53d2c870c9c5b</md5>
     </Item>
     <Item>
-      <id>ThinkPad L13 2 IN 1 Gen 7 Type 21XT 21XU|win11|25H2|tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_25h2_202609.exe</id>
+      <id>ThinkPad L13 2 IN 1 Gen 7 Type 21XT 21XU|win11|25H2|tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_25h2_202611.exe</id>
       <model>ThinkPad L13 2 IN 1 Gen 7 Type 21XT 21XU</model>
       <machineTypes>21XT,21XU</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>25H2</osVersion>
-      <releaseDate>2026-09-23</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_25h2_202609.exe</downloadUrl>
-      <fileName>tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_25h2_202609.exe</fileName>
-      <crc>878f77079120313eb20b322e38f1ffd4c316011844879547534192725cf5a1c3</crc>
-      <md5>091200dae224b419507713b45feda0df</md5>
+      <releaseDate>2026-11-24</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_25h2_202611.exe</downloadUrl>
+      <fileName>tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_25h2_202611.exe</fileName>
+      <crc>68641d0a78d2b0e2a9dc9010c51db58c9bd0c8ea726d2ad7be25bcc67f806b8f</crc>
+      <md5>301a9e5009e3afcd38c8eb4767bc6a15</md5>
     </Item>
     <Item>
       <id>ThinkPad L13 Gen 2 Non-VPro Type 20VH 20VJ|win10|1909|tp_s2-gen-6_s2-yoga-gen-6_l13-gen-2_l13-yoga-gen-2_w1064_1909_202104.exe</id>
@@ -10456,30 +10456,30 @@
       <md5>279b27e457050bdb3f6a1610bc31b35e</md5>
     </Item>
     <Item>
-      <id>ThinkPad L13 Gen 7 Type 21XR 21XS|win11|24H2|tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_24h2_202609.exe</id>
+      <id>ThinkPad L13 Gen 7 Type 21XR 21XS|win11|24H2|tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_24h2_202611.exe</id>
       <model>ThinkPad L13 Gen 7 Type 21XR 21XS</model>
       <machineTypes>21XR,21XS</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>24H2</osVersion>
-      <releaseDate>2026-09-23</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_24h2_202609.exe</downloadUrl>
-      <fileName>tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_24h2_202609.exe</fileName>
-      <crc>805466d4b58fe50fe1d8b4f73e9a97fca8099365d99c608798588e70a4255675</crc>
-      <md5>fb306978152df25bb72d9c763fd727d5</md5>
+      <releaseDate>2026-11-24</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_24h2_202611.exe</downloadUrl>
+      <fileName>tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_24h2_202611.exe</fileName>
+      <crc>d784c632ee1a79a91b7dff27ae5cc049324ec0405b4d99b97b7a7c0e2ac5453e</crc>
+      <md5>bbe7456d4a21a13d40f53d2c870c9c5b</md5>
     </Item>
     <Item>
-      <id>ThinkPad L13 Gen 7 Type 21XR 21XS|win11|25H2|tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_25h2_202609.exe</id>
+      <id>ThinkPad L13 Gen 7 Type 21XR 21XS|win11|25H2|tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_25h2_202611.exe</id>
       <model>ThinkPad L13 Gen 7 Type 21XR 21XS</model>
       <machineTypes>21XR,21XS</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>25H2</osVersion>
-      <releaseDate>2026-09-23</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_25h2_202609.exe</downloadUrl>
-      <fileName>tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_25h2_202609.exe</fileName>
-      <crc>878f77079120313eb20b322e38f1ffd4c316011844879547534192725cf5a1c3</crc>
-      <md5>091200dae224b419507713b45feda0df</md5>
+      <releaseDate>2026-11-24</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_25h2_202611.exe</downloadUrl>
+      <fileName>tp_l13-gen-7_l13-2-in-1-gen-7_intel_w11_25h2_202611.exe</fileName>
+      <crc>68641d0a78d2b0e2a9dc9010c51db58c9bd0c8ea726d2ad7be25bcc67f806b8f</crc>
+      <md5>301a9e5009e3afcd38c8eb4767bc6a15</md5>
     </Item>
     <Item>
       <id>ThinkPad L13 Type 20R3 20R4|win10|1803|tp_s2-5th-gen_s2-yoga-5th-gen_l13_l13yoga_w1064_1803_201911.exe</id>
@@ -12250,30 +12250,30 @@
       <md5>2a041f7e32f1d7245d4c82e03ff3e050</md5>
     </Item>
     <Item>
-      <id>ThinkPad L14 Gen 7 Type 21X2 21X3|win11|24H2|tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_24h2_202609.exe</id>
+      <id>ThinkPad L14 Gen 7 Type 21X2 21X3|win11|24H2|tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_24h2_202611.exe</id>
       <model>ThinkPad L14 Gen 7 Type 21X2 21X3</model>
       <machineTypes>21X2,21X3</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>24H2</osVersion>
-      <releaseDate>2026-09-29</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_24h2_202609.exe</downloadUrl>
-      <fileName>tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_24h2_202609.exe</fileName>
-      <crc>d020a7da011c14ae10a1549429fd930098a1e839c85a05bb2626065f723c91ee</crc>
-      <md5>c8eb4bc6f49b95c8f93a6b0f439bbd4d</md5>
+      <releaseDate>2026-11-24</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_24h2_202611.exe</downloadUrl>
+      <fileName>tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_24h2_202611.exe</fileName>
+      <crc>c2b33149d80a5e025a790a373ca4d33536688e0e12173f3971598c6c232d0a2a</crc>
+      <md5>3d954495e0ea6e3009543155626c444d</md5>
     </Item>
     <Item>
-      <id>ThinkPad L14 Gen 7 Type 21X2 21X3|win11|25H2|tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_25h2_202609.exe</id>
+      <id>ThinkPad L14 Gen 7 Type 21X2 21X3|win11|25H2|tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_25h2_202611.exe</id>
       <model>ThinkPad L14 Gen 7 Type 21X2 21X3</model>
       <machineTypes>21X2,21X3</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>25H2</osVersion>
-      <releaseDate>2026-09-23</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_25h2_202609.exe</downloadUrl>
-      <fileName>tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_25h2_202609.exe</fileName>
-      <crc>f0c31a234f304eec030dbce8eeb3e7f5aa1082e55501009ee065dd8834d85689</crc>
-      <md5>4baaec6bc5cace129de99a7f6eda7847</md5>
+      <releaseDate>2026-11-24</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_25h2_202611.exe</downloadUrl>
+      <fileName>tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_25h2_202611.exe</fileName>
+      <crc>6de81a9c26f477fe67d426ceb03289face48f3494c42cb37cca5e049ee578924</crc>
+      <md5>7c7cbc849fb6ebebb133dbb3daf99786</md5>
     </Item>
     <Item>
       <id>ThinkPad L14 Gen 7 Type 21X6 21X7|win11|24H2|tp_l14_mt21x6_mt21x7_l16_mt21xc_mt21xd_w11_24h2_202610.exe</id>
@@ -12547,6 +12547,32 @@
       <fileName>tp_l14gen1_mt20u5_mt20u6_l15gen1_mt20u7_mt20u8_amd_w11_22_22h2_202310.exe</fileName>
       <crc>5dc724b2f9f4f877f849cadb9a42fe18441e9f9d5ccc9f339a207eb89337f39e</crc>
       <md5>bc960e2b0d556b8918c689c0c8d3b5e2</md5>
+    </Item>
+    <Item>
+      <id>ThinkPad L14P Gen 6 Type 21UA|win11|24H2|tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202610.exe</id>
+      <model>ThinkPad L14P Gen 6 Type 21UA</model>
+      <machineTypes>21UA</machineTypes>
+      <machineTypeCount>1</machineTypeCount>
+      <os>win11</os>
+      <osVersion>24H2</osVersion>
+      <releaseDate>2026-11-20</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202610.exe</downloadUrl>
+      <fileName>tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202610.exe</fileName>
+      <crc>a24604980f6d365042a82e03ec0fdd7fb3e7eac0e0576c475254501ca81eea6b</crc>
+      <md5>b7a397ef46c2b89871e24ab9007e8216</md5>
+    </Item>
+    <Item>
+      <id>ThinkPad L14P Gen 6 Type 21UA|win11|25H2|tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202610.exe</id>
+      <model>ThinkPad L14P Gen 6 Type 21UA</model>
+      <machineTypes>21UA</machineTypes>
+      <machineTypeCount>1</machineTypeCount>
+      <os>win11</os>
+      <osVersion>25H2</osVersion>
+      <releaseDate>2026-11-20</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202610.exe</downloadUrl>
+      <fileName>tp_e14_g7_e16_g3_l14p_g6_mt21sx-sy-sr-ss-ua_w11_24h2_25h2_202610.exe</fileName>
+      <crc>a24604980f6d365042a82e03ec0fdd7fb3e7eac0e0576c475254501ca81eea6b</crc>
+      <md5>b7a397ef46c2b89871e24ab9007e8216</md5>
     </Item>
     <Item>
       <id>ThinkPad L15 Gen 2 Type 20X3 20X4|win10|1903|tp_l14gen2_mt20x1-20x2-l15gen2_mt20x3-20x4_w1064_1903_202211.exe</id>
@@ -13641,30 +13667,30 @@
       <md5>4c7d4c1e05bd0226e76a2bf4253af223</md5>
     </Item>
     <Item>
-      <id>ThinkPad L16 Gen 3 Type 21X8 21X9|win11|24H2|tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_24h2_202609.exe</id>
+      <id>ThinkPad L16 Gen 3 Type 21X8 21X9|win11|24H2|tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_24h2_202611.exe</id>
       <model>ThinkPad L16 Gen 3 Type 21X8 21X9</model>
       <machineTypes>21X8,21X9</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>24H2</osVersion>
-      <releaseDate>2026-09-29</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_24h2_202609.exe</downloadUrl>
-      <fileName>tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_24h2_202609.exe</fileName>
-      <crc>d020a7da011c14ae10a1549429fd930098a1e839c85a05bb2626065f723c91ee</crc>
-      <md5>c8eb4bc6f49b95c8f93a6b0f439bbd4d</md5>
+      <releaseDate>2026-11-24</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_24h2_202611.exe</downloadUrl>
+      <fileName>tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_24h2_202611.exe</fileName>
+      <crc>c2b33149d80a5e025a790a373ca4d33536688e0e12173f3971598c6c232d0a2a</crc>
+      <md5>3d954495e0ea6e3009543155626c444d</md5>
     </Item>
     <Item>
-      <id>ThinkPad L16 Gen 3 Type 21X8 21X9|win11|25H2|tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_25h2_202609.exe</id>
+      <id>ThinkPad L16 Gen 3 Type 21X8 21X9|win11|25H2|tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_25h2_202611.exe</id>
       <model>ThinkPad L16 Gen 3 Type 21X8 21X9</model>
       <machineTypes>21X8,21X9</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>25H2</osVersion>
-      <releaseDate>2026-09-23</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_25h2_202609.exe</downloadUrl>
-      <fileName>tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_25h2_202609.exe</fileName>
-      <crc>f0c31a234f304eec030dbce8eeb3e7f5aa1082e55501009ee065dd8834d85689</crc>
-      <md5>4baaec6bc5cace129de99a7f6eda7847</md5>
+      <releaseDate>2026-11-24</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_25h2_202611.exe</downloadUrl>
+      <fileName>tp_l14_mt21x2_mt21x3_l16_mt21x8_mt21x9_no_wwan_w11_25h2_202611.exe</fileName>
+      <crc>6de81a9c26f477fe67d426ceb03289face48f3494c42cb37cca5e049ee578924</crc>
+      <md5>7c7cbc849fb6ebebb133dbb3daf99786</md5>
     </Item>
     <Item>
       <id>ThinkPad L16 Gen 3 Type 21XC 21XD|win11|24H2|tp_l14_mt21x6_mt21x7_l16_mt21xc_mt21xd_w11_24h2_202610.exe</id>
@@ -19374,30 +19400,30 @@
       <md5>bc2b048680e6533498b03f292d02ad4f</md5>
     </Item>
     <Item>
-      <id>ThinkPad P16V Gen 3 Type 21RS 21RT|win11|24H2|tp_p16vgen3_mt21rs-21rt_w1164_24h2_202608.exe</id>
+      <id>ThinkPad P16V Gen 3 Type 21RS 21RT|win11|24H2|tp_p16vgen3_mt21rs-21rt_w1164_24h2_202610.exe</id>
       <model>ThinkPad P16V Gen 3 Type 21RS 21RT</model>
       <machineTypes>21RS,21RT</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>24H2</osVersion>
-      <releaseDate>2026-09-02</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_p16vgen3_mt21rs-21rt_w1164_24h2_202608.exe</downloadUrl>
-      <fileName>tp_p16vgen3_mt21rs-21rt_w1164_24h2_202608.exe</fileName>
-      <crc>d3f4077f2ba3852d314f3d701c6e57471cb85b70e35d074427dbabd0e2a7c232</crc>
-      <md5>8ec6bef30c98b581d647359c9841a006</md5>
+      <releaseDate>2026-11-11</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_p16vgen3_mt21rs-21rt_w1164_24h2_202610.exe</downloadUrl>
+      <fileName>tp_p16vgen3_mt21rs-21rt_w1164_24h2_202610.exe</fileName>
+      <crc>e270e2a13c65b56b135c02818b72d758a41123f083f94a3f58f8fb91c0221445</crc>
+      <md5>52c04075603e680b487be0782645d1e7</md5>
     </Item>
     <Item>
-      <id>ThinkPad P16V Gen 3 Type 21RS 21RT|win11|25H2|tp_p16vgen3_mt21rs-21rt_w1164_25h2_202608.exe</id>
+      <id>ThinkPad P16V Gen 3 Type 21RS 21RT|win11|25H2|tp_p16vgen3_mt21rs-21rt_w1164_25h2_202610.exe</id>
       <model>ThinkPad P16V Gen 3 Type 21RS 21RT</model>
       <machineTypes>21RS,21RT</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>25H2</osVersion>
-      <releaseDate>2026-09-02</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_p16vgen3_mt21rs-21rt_w1164_25h2_202608.exe</downloadUrl>
-      <fileName>tp_p16vgen3_mt21rs-21rt_w1164_25h2_202608.exe</fileName>
-      <crc>1a424a6379f1be0109df429398f4c1b3ebdff00a6c5b968651f5afc6b8721a18</crc>
-      <md5>643708d876b4cb9dc6cad754b2f8583d</md5>
+      <releaseDate>2026-11-11</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_p16vgen3_mt21rs-21rt_w1164_25h2_202610.exe</downloadUrl>
+      <fileName>tp_p16vgen3_mt21rs-21rt_w1164_25h2_202610.exe</fileName>
+      <crc>fd063c73c2d10e31e7add3b01e98c3ad3b7942ce45bd7a09ccfd4dea00c4873a</crc>
+      <md5>bda7562546ac535232b1e5f980aeb2ac</md5>
     </Item>
     <Item>
       <id>ThinkPad P17 Gen 1 Type 20SN 20SQ|win10|1809|tp_p15_p17_w1064_1809_202012.exe</id>
@@ -22123,7 +22149,7 @@
       <machineTypeCount>2</machineTypeCount>
       <os>win10</os>
       <osVersion>21H2</osVersion>
-      <releaseDate>2026-11-12</releaseDate>
+      <releaseDate>2026-12-01</releaseDate>
       <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w1064_21h2_202610.exe</downloadUrl>
       <fileName>tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w1064_21h2_202610.exe</fileName>
       <crc>53f2aaded8aa85d882eddd725ac70d4a1575f1d6afeeb4493e21804495e5feb5</crc>
@@ -22136,7 +22162,7 @@
       <machineTypeCount>2</machineTypeCount>
       <os>win10</os>
       <osVersion>22H2</osVersion>
-      <releaseDate>2026-11-12</releaseDate>
+      <releaseDate>2026-12-01</releaseDate>
       <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w1064_22h2_202610.exe</downloadUrl>
       <fileName>tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w1064_22h2_202610.exe</fileName>
       <crc>3ba4da9e8cafa6689aa3e16735b36d751f74247e8bc9cfe98967feb58a2faa15</crc>
@@ -22162,7 +22188,7 @@
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>23H2</osVersion>
-      <releaseDate>2026-11-12</releaseDate>
+      <releaseDate>2026-12-01</releaseDate>
       <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w11_23h2_202512.exe</downloadUrl>
       <fileName>tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w11_23h2_202512.exe</fileName>
       <crc>2d5b1e8971482a5c602a9fccfbfc3e5b308d15f210015b1681295e481e8fbcad</crc>
@@ -22182,17 +22208,17 @@
       <md5>e00dadbbac92804844a45cd5c414f811</md5>
     </Item>
     <Item>
-      <id>ThinkPad T14 Gen 5 Type 21ML 21MM|win11|25H2|tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w11_25h2_202606.exe</id>
+      <id>ThinkPad T14 Gen 5 Type 21ML 21MM|win11|25H2|tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w11_25h2_202610.exe</id>
       <model>ThinkPad T14 Gen 5 Type 21ML 21MM</model>
       <machineTypes>21ML,21MM</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>25H2</osVersion>
-      <releaseDate>2026-11-12</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w11_25h2_202606.exe</downloadUrl>
-      <fileName>tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w11_25h2_202606.exe</fileName>
-      <crc>d8f42cbaf69cc45a3034cc8f7973a02c3d3df9dfc3557a60cfa6a5bac5a2b79a</crc>
-      <md5>b9f011eba776bebb5e2de434bb0e0dbf</md5>
+      <releaseDate>2026-12-01</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w11_25h2_202610.exe</downloadUrl>
+      <fileName>tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w11_25h2_202610.exe</fileName>
+      <crc>fc851551ef0143dc43b1296ed9b32df04358c955a89e52aecdd5b1d859641858</crc>
+      <md5>64daf2d0f2089fa869d94135aa63e8ac</md5>
     </Item>
     <Item>
       <id>ThinkPad T14 Gen 6 Type 21QC 21QD|win11|23H2|tp_t14_gen6_t16_gen4_mt_21qc-21qd_21qe_21qf_w11_23h2_202512.exe</id>
@@ -25295,7 +25321,7 @@
       <machineTypeCount>2</machineTypeCount>
       <os>win10</os>
       <osVersion>21H2</osVersion>
-      <releaseDate>2026-11-12</releaseDate>
+      <releaseDate>2026-12-01</releaseDate>
       <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w1064_21h2_202610.exe</downloadUrl>
       <fileName>tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w1064_21h2_202610.exe</fileName>
       <crc>53f2aaded8aa85d882eddd725ac70d4a1575f1d6afeeb4493e21804495e5feb5</crc>
@@ -25308,7 +25334,7 @@
       <machineTypeCount>2</machineTypeCount>
       <os>win10</os>
       <osVersion>22H2</osVersion>
-      <releaseDate>2026-11-12</releaseDate>
+      <releaseDate>2026-12-01</releaseDate>
       <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w1064_22h2_202610.exe</downloadUrl>
       <fileName>tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w1064_22h2_202610.exe</fileName>
       <crc>3ba4da9e8cafa6689aa3e16735b36d751f74247e8bc9cfe98967feb58a2faa15</crc>
@@ -25334,7 +25360,7 @@
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>23H2</osVersion>
-      <releaseDate>2026-11-12</releaseDate>
+      <releaseDate>2026-12-01</releaseDate>
       <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w11_23h2_202512.exe</downloadUrl>
       <fileName>tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w11_23h2_202512.exe</fileName>
       <crc>2d5b1e8971482a5c602a9fccfbfc3e5b308d15f210015b1681295e481e8fbcad</crc>
@@ -25354,17 +25380,17 @@
       <md5>e00dadbbac92804844a45cd5c414f811</md5>
     </Item>
     <Item>
-      <id>ThinkPad T16 Gen 3 Type 21MN 21MQ|win11|25H2|tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w11_25h2_202606.exe</id>
+      <id>ThinkPad T16 Gen 3 Type 21MN 21MQ|win11|25H2|tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w11_25h2_202610.exe</id>
       <model>ThinkPad T16 Gen 3 Type 21MN 21MQ</model>
       <machineTypes>21MN,21MQ</machineTypes>
       <machineTypeCount>2</machineTypeCount>
       <os>win11</os>
       <osVersion>25H2</osVersion>
-      <releaseDate>2026-11-12</releaseDate>
-      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w11_25h2_202606.exe</downloadUrl>
-      <fileName>tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w11_25h2_202606.exe</fileName>
-      <crc>d8f42cbaf69cc45a3034cc8f7973a02c3d3df9dfc3557a60cfa6a5bac5a2b79a</crc>
-      <md5>b9f011eba776bebb5e2de434bb0e0dbf</md5>
+      <releaseDate>2026-12-01</releaseDate>
+      <downloadUrl>https://download.lenovo.com/pccbbs/mobiles/tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w11_25h2_202610.exe</downloadUrl>
+      <fileName>tp_t14_gen5_mt21ml-21mm-t16_gen3_mt21mn-21mq_w11_25h2_202610.exe</fileName>
+      <crc>fc851551ef0143dc43b1296ed9b32df04358c955a89e52aecdd5b1d859641858</crc>
+      <md5>64daf2d0f2089fa869d94135aa63e8ac</md5>
     </Item>
     <Item>
       <id>ThinkPad T16 Gen 4 Type 21QE 21QF|win11|23H2|tp_t14_gen6_t16_gen4_mt_21qc-21qd_21qe_21qf_w11_23h2_202512.exe</id>
