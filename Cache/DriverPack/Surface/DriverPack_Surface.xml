@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<SurfaceCatalog schemaVersion="1" generatedAtUtc="2026-12-03T01:11:06Z" category="DriverPack">
-  <Source name="Microsoft Surface Drivers and Firmware" catalogSha256="709a4b78196edc36b77fbd02a94852257c305f7204b9d0229dda8200fcfe733a" catalogType="SupportArticle" uri="https://support.microsoft.com/en-us/surface/download-drivers-and-firmware-for-surface-09bb2e09-2a4b-cb69-0951-078a7739e120" />
+<SurfaceCatalog schemaVersion="1" generatedAtUtc="2026-12-05T11:15:54Z" category="DriverPack">
+  <Source uri="https://support.microsoft.com/en-us/surface/download-drivers-and-firmware-for-surface-09bb2e09-2a4b-cb69-0951-078a7739e120" catalogSha256="d91a1f883c806aa182f1129953ba17a2405dbfe2141ac51abe63f1e8c653399f" name="Microsoft Surface Drivers and Firmware" catalogType="SupportArticle" />
   <CatalogMetadata articleGuid="09bb2e09-2a4b-cb69-0951-078a7739e120" />
   <Items>
     <Item>
@@ -300,7 +300,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>742125568</sizeBytes>
-      <datePublished>2026-10-28</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -315,7 +315,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>926654464</sizeBytes>
-      <datePublished>2026-11-04</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -328,9 +328,9 @@
       <msiUrl>https://download.microsoft.com/download/e421ce83-c5a6-47a9-83a5-35ed280d6ef1/SurfaceHub3_Hub2S_Win11_22631_26.073.33266.0.msi</msiUrl>
       <fileName>SurfaceHub3_Hub2S_Win11_22631_26.073.33266.0.msi</fileName>
       <format>msi</format>
-      <version>1.0</version>
+      <version>1</version>
       <sizeBytes>1161416704</sizeBytes>
-      <datePublished>2026-09-11</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -360,7 +360,7 @@
       <format>msi</format>
       <version>1.0</version>
       <sizeBytes>533954560</sizeBytes>
-      <datePublished>2026-10-19</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -374,7 +374,7 @@
       <format>txt</format>
       <version>1</version>
       <sizeBytes>57</sizeBytes>
-      <datePublished>2026-06-24</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -389,7 +389,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>687312896</sizeBytes>
-      <datePublished>2026-10-14</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -479,7 +479,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>735887360</sizeBytes>
-      <datePublished>2026-08-14</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -494,7 +494,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>767975424</sizeBytes>
-      <datePublished>2026-10-08</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -509,7 +509,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>815017984</sizeBytes>
-      <datePublished>2026-11-04</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -524,7 +524,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>1032523776</sizeBytes>
-      <datePublished>2026-09-11</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -539,7 +539,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>989470720</sizeBytes>
-      <datePublished>2026-10-23</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -554,7 +554,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>530989056</sizeBytes>
-      <datePublished>2026-11-16</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -569,7 +569,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>693526528</sizeBytes>
-      <datePublished>2026-11-06</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -584,22 +584,22 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>1283637248</sizeBytes>
-      <datePublished>2026-12-02</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
-      <id>108014|SurfaceLaptop7withIntel_Win11_22631_26.102.27846.0.msi</id>
+      <id>108014|SurfaceLaptop7withIntel_Win11_26100_26.114.42377.0.msi</id>
       <model>Surface Laptop for Business 7th Edition with Intel</model>
       <downloadTitle>Surface Laptop for Business 7th Edition with Intel</downloadTitle>
       <packageId>108014</packageId>
       <downloadCenterUrl>https://www.microsoft.com/download/details.aspx?id=108014</downloadCenterUrl>
-      <downloadUrl>https://download.microsoft.com/download/1543bd80-9cae-498d-8b0f-9841e4d7b2a8/SurfaceLaptop7withIntel_Win11_22631_26.102.27846.0.msi</downloadUrl>
-      <msiUrl>https://download.microsoft.com/download/1543bd80-9cae-498d-8b0f-9841e4d7b2a8/SurfaceLaptop7withIntel_Win11_22631_26.102.27846.0.msi</msiUrl>
-      <fileName>SurfaceLaptop7withIntel_Win11_22631_26.102.27846.0.msi</fileName>
+      <downloadUrl>https://download.microsoft.com/download/1543bd80-9cae-498d-8b0f-9841e4d7b2a8/SurfaceLaptop7withIntel_Win11_26100_26.114.42377.0.msi</downloadUrl>
+      <msiUrl>https://download.microsoft.com/download/1543bd80-9cae-498d-8b0f-9841e4d7b2a8/SurfaceLaptop7withIntel_Win11_26100_26.114.42377.0.msi</msiUrl>
+      <fileName>SurfaceLaptop7withIntel_Win11_26100_26.114.42377.0.msi</fileName>
       <format>msi</format>
       <version>1.0</version>
-      <sizeBytes>934871040</sizeBytes>
-      <datePublished>2026-11-18</datePublished>
+      <sizeBytes>934813696</sizeBytes>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -614,7 +614,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>1283395584</sizeBytes>
-      <datePublished>2026-12-02</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -659,7 +659,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>849080320</sizeBytes>
-      <datePublished>2026-08-14</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -674,7 +674,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>843616256</sizeBytes>
-      <datePublished>2026-09-11</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -689,7 +689,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>2017165312</sizeBytes>
-      <datePublished>2026-11-04</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -704,7 +704,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>1190178816</sizeBytes>
-      <datePublished>2026-11-07</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -719,7 +719,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>1051693056</sizeBytes>
-      <datePublished>2026-11-07</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -734,7 +734,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>1847021568</sizeBytes>
-      <datePublished>2026-11-16</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -752,18 +752,18 @@
       <supportedOperatingSystems>Windows 10 Windows 8.1 Windows 10 Tech Preview</supportedOperatingSystems>
     </Item>
     <Item>
-      <id>105947|SurfacePro10forBusiness_Win11_22631_26.091.15004.0.msi</id>
+      <id>105947|SurfacePro10forBusiness_Win11_26100_26.113.32670.0.msi</id>
       <model>Surface Pro 10 for Business</model>
       <downloadTitle>Surface Pro 10 for Business</downloadTitle>
       <packageId>105947</packageId>
       <downloadCenterUrl>https://www.microsoft.com/download/details.aspx?id=105947</downloadCenterUrl>
-      <downloadUrl>https://download.microsoft.com/download/9185dccf-8be8-4395-8eda-a45cbf93ed91/SurfacePro10forBusiness_Win11_22631_26.091.15004.0.msi</downloadUrl>
-      <msiUrl>https://download.microsoft.com/download/9185dccf-8be8-4395-8eda-a45cbf93ed91/SurfacePro10forBusiness_Win11_22631_26.091.15004.0.msi</msiUrl>
-      <fileName>SurfacePro10forBusiness_Win11_22631_26.091.15004.0.msi</fileName>
+      <downloadUrl>https://download.microsoft.com/download/9185dccf-8be8-4395-8eda-a45cbf93ed91/SurfacePro10forBusiness_Win11_26100_26.113.32670.0.msi</downloadUrl>
+      <msiUrl>https://download.microsoft.com/download/9185dccf-8be8-4395-8eda-a45cbf93ed91/SurfacePro10forBusiness_Win11_26100_26.113.32670.0.msi</msiUrl>
+      <fileName>SurfacePro10forBusiness_Win11_26100_26.113.32670.0.msi</fileName>
       <format>msi</format>
       <version>1</version>
-      <sizeBytes>1022406656</sizeBytes>
-      <datePublished>2026-10-16</datePublished>
+      <sizeBytes>998879232</sizeBytes>
+      <datePublished>2026-12-03</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -778,7 +778,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>1161981952</sizeBytes>
-      <datePublished>2026-10-19</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -793,7 +793,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>647004160</sizeBytes>
-      <datePublished>2026-10-30</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -808,7 +808,7 @@
       <format>msi</format>
       <version>1.0</version>
       <sizeBytes>532238336</sizeBytes>
-      <datePublished>2026-11-14</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -822,7 +822,7 @@
       <format>txt</format>
       <version>1</version>
       <sizeBytes>54</sizeBytes>
-      <datePublished>2026-06-24</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -837,7 +837,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>808103936</sizeBytes>
-      <datePublished>2026-10-14</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -852,7 +852,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>690786304</sizeBytes>
-      <datePublished>2026-11-06</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -999,9 +999,9 @@
       <msiUrl>https://download.microsoft.com/download/b7ea0d32-93fb-4733-b78c-4263b314dbf4/SurfacePro7_Win10_19045_25.090.3497.0.msi</msiUrl>
       <fileName>SurfacePro7_Win10_19045_25.090.3497.0.msi</fileName>
       <format>msi</format>
-      <version>1.0</version>
+      <version>1</version>
       <sizeBytes>710602752</sizeBytes>
-      <datePublished>2026-06-24</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -1014,9 +1014,9 @@
       <msiUrl>https://download.microsoft.com/download/b7ea0d32-93fb-4733-b78c-4263b314dbf4/SurfacePro7_Win11_22621_25.090.3489.0.msi</msiUrl>
       <fileName>SurfacePro7_Win11_22621_25.090.3489.0.msi</fileName>
       <format>msi</format>
-      <version>1.0</version>
+      <version>1</version>
       <sizeBytes>711032832</sizeBytes>
-      <datePublished>2026-06-24</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -1031,7 +1031,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>1005178880</sizeBytes>
-      <datePublished>2026-09-11</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -1046,7 +1046,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>1013727232</sizeBytes>
-      <datePublished>2026-08-25</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -1061,7 +1061,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>404353024</sizeBytes>
-      <datePublished>2026-11-17</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -1076,7 +1076,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>898347008</sizeBytes>
-      <datePublished>2026-10-05</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -1091,7 +1091,7 @@
       <format>msi</format>
       <version>1.0</version>
       <sizeBytes>923975680</sizeBytes>
-      <datePublished>2026-11-06</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -1106,7 +1106,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>1120665600</sizeBytes>
-      <datePublished>2026-09-02</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -1121,7 +1121,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>1120665600</sizeBytes>
-      <datePublished>2026-09-02</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -1181,7 +1181,7 @@
       <format>msi</format>
       <version>1</version>
       <sizeBytes>2066432000</sizeBytes>
-      <datePublished>2026-10-28</datePublished>
+      <datePublished>2026-12-04</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
