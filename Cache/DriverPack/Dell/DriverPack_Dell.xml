@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<DellCatalog schemaVersion="1" generatedAtUtc="2026-12-09T15:38:05Z" category="DriverPack">
-  <Source catalogXmlFile="DriverPackCatalog.xml" catalogXmlSha256="9b09fac016423fd075a8c207e46608a5e71a38f0734dcdb047705c40191651f2" name="Dell Driver Pack Catalog" catalogCabUri="https://downloads.dell.com/catalog/DriverPackCatalog.cab" catalogCabSha256="44998e8a2e4de711887cbcecea491c01b2eb8f49da925fc5d1afae503b8ed78e" />
-  <CatalogMetadata schemaVersion="2.3" baseLocation="downloads.dell.com" baseLocationAccessProtocols="HTTP FTP" dateTime="2026-11-24T05:05:54" version="2026.11.04" />
+<DellCatalog schemaVersion="1" generatedAtUtc="2026-12-10T17:22:39Z" category="DriverPack">
+  <Source catalogCabUri="https://downloads.dell.com/catalog/DriverPackCatalog.cab" name="Dell Driver Pack Catalog" catalogCabSha256="a87b2bb8dc259aef39b82d4c8c82feafe5e4078654fcfbe7aafde577ac1b769d" catalogXmlFile="DriverPackCatalog.xml" catalogXmlSha256="35660743847e1bf7ea0aa2cb5cf6512f9298f9c0f74dadeea94e34ff998107ff" />
+  <CatalogMetadata baseLocation="downloads.dell.com" version="2026.12.02" dateTime="2026-12-08T07:25:07" baseLocationAccessProtocols="HTTP FTP" schemaVersion="2.3" />
   <Items>
     <Item>
       <releaseId>001T5</releaseId>
@@ -628,34 +628,6 @@
       </SupportedSystems>
       <SupportedOperatingSystems>
         <OperatingSystem osCode="Windows10" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
-      <releaseId>0DR7C</releaseId>
-      <type>Win</type>
-      <name>DT1265-0DR7C_Win11_1.0_A03.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A03</dellVersion>
-      <dateTime>2026-10-13T00:53:07</dateTime>
-      <hashMD5>7AA01B6F80600FBD224E663216EF388C</hashMD5>
-      <hashSHA1>E6131E9C8E3D2EA501274FA4D111045646566887</hashSHA1>
-      <hashSHA256>4081C2E23297EEFDA34AB57216424FC0698B783BC23193B17BC703C02FCE517A</hashSHA256>
-      <sizeBytes>2027929112</sizeBytes>
-      <path>FOLDER14913991M/1/DT1265-0DR7C_Win11_1.0_A03.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14913991M/1/DT1265-0DR7C_Win11_1.0_A03.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="54" brandPrefix="DD" systemId="0E0D" systemName="Dell Tower DT1265" generation="-" rtsDate="2026-02-19T16:00:00" />
-        <System brandKey="54" brandPrefix="DD" systemId="0E7C" systemName="Dell Tower DT1265" generation="-" rtsDate="2026-02-19T16:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
       </SupportedOperatingSystems>
     </Item>
     <Item>
@@ -1388,6 +1360,34 @@
       <SupportedOperatingSystems>
         <OperatingSystem osCode="Windows7" osVendor="Microsoft" osArch="x86" osType="client" majorVersion="6" minorVersion="1" spMajorVersion="0" spMinorVersion="0" />
         <OperatingSystem osCode="Windows7" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="6" minorVersion="1" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
+      <releaseId>14Y01</releaseId>
+      <type>Win</type>
+      <name>PV14250-14Y01_Win11_1.0_A05.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A05</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>87EEC0A4560A3F2878C9A761D4AB52D1</hashMD5>
+      <hashSHA1>0334C9F74410F57EC73847B6D180A0CD29FE2591</hashSHA1>
+      <hashSHA256>D3C769D38332B1B3C7F21B8CC5AB88E70DA722FA6CDDB565FFF714E986516046</hashSHA256>
+      <sizeBytes>816505736</sizeBytes>
+      <path>FOLDER15188495M/1/PV14250-14Y01_Win11_1.0_A05.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15188495M/1/PV14250-14Y01_Win11_1.0_A05.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="58" brandPrefix="DPL" systemId="0DE8" systemName="Dell Pro 14 Essential PV14250" generation="-" rtsDate="2025-08-26T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0DE9" systemName="Dell Pro 14 Essential PV14250" generation="-" rtsDate="2025-08-26T16:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
       </SupportedOperatingSystems>
     </Item>
     <Item>
@@ -2490,6 +2490,34 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
+      <releaseId>233KT</releaseId>
+      <type>Win</type>
+      <name>FCS1250-233KT_Win11_1.0_A07.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A07</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>CA76CE03B26B318294B67D3A74314224</hashMD5>
+      <hashSHA1>618D270D206ED1664636EBAD73148E60452215F2</hashSHA1>
+      <hashSHA256>51681A00FFDCF4C3E8657AA9D56E5339E24C9EB6FC1475A35CE0A1093269952A</hashSHA256>
+      <sizeBytes>2813407600</sizeBytes>
+      <path>FOLDER15065765M/1/FCS1250-233KT_Win11_1.0_A07.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15065765M/1/FCS1250-233KT_Win11_1.0_A07.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="59" brandPrefix="DPMD" systemId="0CFD" systemName="Dell Pro Max Slim FCS1250" generation="-" rtsDate="2025-03-19T16:00:00" />
+        <System brandKey="59" brandPrefix="DPMD" systemId="0E76" systemName="Dell Pro Max Slim FCS1250" generation="-" rtsDate="2025-03-19T16:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
       <releaseId>23V7P</releaseId>
       <type>Win</type>
       <name>R7910-win10-A05-23V7P.CAB</name>
@@ -2629,6 +2657,33 @@
       </SupportedSystems>
       <SupportedOperatingSystems>
         <OperatingSystem osCode="Windows10" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
+      <releaseId>28YXX</releaseId>
+      <type>Win</type>
+      <name>RA02260-28YXX_Win11_1.0_A05.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A05</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>30C35B912D64D42D63C3BE4750538B3A</hashMD5>
+      <hashSHA1>96AAE469F70ED496433289166F5C3E2D4D0BBC71</hashSHA1>
+      <hashSHA256>7C74EBBB2278ABE35228B12682D8213BC439B7D3200907B701670E1BB345ED9A</hashSHA256>
+      <sizeBytes>1224651400</sizeBytes>
+      <path>FOLDER15188511M/1/RA02260-28YXX_Win11_1.0_A05.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15188511M/1/RA02260-28YXX_Win11_1.0_A05.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="61" brandPrefix="DPRL" systemId="0D67" systemName="Dell Pro Rugged 12 Tablet RA02260" generation="-" rtsDate="2025-10-06T16:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
       </SupportedOperatingSystems>
     </Item>
     <Item>
@@ -3246,6 +3301,34 @@
       </SupportedSystems>
       <SupportedOperatingSystems>
         <OperatingSystem osCode="Windows10" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
+      <releaseId>2X78R</releaseId>
+      <type>Win</type>
+      <name>PE11260-2X78R_Win11_1.0_A04.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A04</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>4553158B9E1FD5C93AD37803FF0B37D4</hashMD5>
+      <hashSHA1>935D89DAF5287ECA0C2E04890DE515CD94F8072A</hashSHA1>
+      <hashSHA256>BFABF597C81C6CFC6AE972AD3D21FAAB6471F98342AE54BF0EC190CC203E7DCE</hashSHA256>
+      <sizeBytes>661517224</sizeBytes>
+      <path>FOLDER15198656M/1/PE11260-2X78R_Win11_1.0_A04.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15198656M/1/PE11260-2X78R_Win11_1.0_A04.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="55" brandPrefix="DEL" systemId="0D7D" systemName="Dell Pro Education 11 PE11260" generation="-" rtsDate="2026-02-13T06:00:00" />
+        <System brandKey="55" brandPrefix="DEL" systemId="0D7E" systemName="Dell Pro Education 11 PE11260" generation="-" rtsDate="2026-02-13T06:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
       </SupportedOperatingSystems>
     </Item>
     <Item>
@@ -4265,6 +4348,33 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
+      <releaseId>3V42D</releaseId>
+      <type>Win</type>
+      <name>RA00260-3V42D_Win11_1.0_A05.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A05</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>3296CED01530B9CF38F7CAD6FF2B107F</hashMD5>
+      <hashSHA1>9D5D057697390B6DF0947105868F69A2FB613D6E</hashSHA1>
+      <hashSHA256>2529CE03B2FE0D5901857F2D24FE146C09F044C590C9734BDB2B7D3C86901A04</hashSHA256>
+      <sizeBytes>1226437312</sizeBytes>
+      <path>FOLDER15188498M/1/RA00260-3V42D_Win11_1.0_A05.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15188498M/1/RA00260-3V42D_Win11_1.0_A05.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="61" brandPrefix="DPRL" systemId="0D66" systemName="Dell Pro Rugged 10 Tablet RA00260" generation="-" rtsDate="2025-10-06T16:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
       <releaseId>3V4XK</releaseId>
       <type>Win</type>
       <name>OptiPlex-7020-Tower-3V4XK_Win11_1.0_A10.exe</name>
@@ -4631,33 +4741,6 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
-      <releaseId>45TC4</releaseId>
-      <type>Win</type>
-      <name>RA02260-45TC4_Win11_1.0_A04.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A04</dellVersion>
-      <dateTime>2026-10-13T00:53:07</dateTime>
-      <hashMD5>8A7B2BEBB61BAD83DD713B5569CA57AC</hashMD5>
-      <hashSHA1>B5E56BC51145E416689BDFE82312414B0F40C2BF</hashSHA1>
-      <hashSHA256>E9C9DBF0B748FE35973275ED8363DFE32FB2053C64F568ECB846F357E8EF8C76</hashSHA256>
-      <sizeBytes>1224720464</sizeBytes>
-      <path>FOLDER14939714M/1/RA02260-45TC4_Win11_1.0_A04.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14939714M/1/RA02260-45TC4_Win11_1.0_A04.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="61" brandPrefix="DPRL" systemId="0D67" systemName="Dell Pro Rugged 12 Tablet RA02260" generation="-" rtsDate="2025-10-06T16:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
       <releaseId>45VJ9</releaseId>
       <type>Win</type>
       <name>7212-win7-A08-45VJ9.CAB</name>
@@ -4767,60 +4850,6 @@
       <SupportedOperatingSystems>
         <OperatingSystem osCode="Windows10" osVendor="Microsoft" osArch="x86" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
         <OperatingSystem osCode="Windows10" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
-      <releaseId>47WY2</releaseId>
-      <type>Win</type>
-      <name>PE14260-47WY2_Win11_1.0_A03.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A03</dellVersion>
-      <dateTime>2026-10-13T00:53:07</dateTime>
-      <hashMD5>7B26E1A17315E81A201B1EA5D40AA2B2</hashMD5>
-      <hashSHA1>C9AC92633CF3FF63ABBA69B0B90BE36AC0BAB364</hashSHA1>
-      <hashSHA256>5B1C7E83976B454722945FCDAF89B8345F02176A730F4EA91411681262C492D7</hashSHA256>
-      <sizeBytes>676127992</sizeBytes>
-      <path>FOLDER14927120M/1/PE14260-47WY2_Win11_1.0_A03.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14927120M/1/PE14260-47WY2_Win11_1.0_A03.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="55" brandPrefix="DEL" systemId="0DED" systemName="Dell Pro Education 14 PE14260" generation="-" rtsDate="2026-02-13T05:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
-      <releaseId>49RJY</releaseId>
-      <type>Win</type>
-      <name>XPS-14-9440-49RJY_Win11_1.0_A10.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A10</dellVersion>
-      <dateTime>2026-04-10T02:09:16</dateTime>
-      <hashMD5>1403B1E07BAEA6CE4C100F145547F151</hashMD5>
-      <hashSHA1>B09EFFCABA9A6E2F6E929266CC080E21BE3B3F06</hashSHA1>
-      <hashSHA256>66F5C1156DD117A975C5C1179809FE93E6E9D58D2AC8F808E66AB33CE8D74DCE</hashSHA256>
-      <sizeBytes>2094564104</sizeBytes>
-      <path>FOLDER14229771M/1/XPS-14-9440-49RJY_Win11_1.0_A10.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14229771M/1/XPS-14-9440-49RJY_Win11_1.0_A10.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="72" brandPrefix="XPSNOTEBOOK" systemId="0C6B" systemName="XPS 14 9440" rtsDate="2024-02-19T16:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
       </SupportedOperatingSystems>
     </Item>
     <Item>
@@ -4934,36 +4963,6 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
-      <releaseId>4CRFW</releaseId>
-      <type>Win</type>
-      <name>Latitude-7350-4CRFW_Win11_1.0_A10.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A10</dellVersion>
-      <dateTime>2026-09-22T02:46:29</dateTime>
-      <hashMD5>673CC116F8A5A152B4EB4A828EF44D09</hashMD5>
-      <hashSHA1>0262DDC6AC756D97743F36D19C7C2A0067F9B1B3</hashSHA1>
-      <hashSHA256>5E3FBCAAE0AFF9F6D9F96357399D9D9A86D586FDDF7604F8FBBBA20AD7BCC9EA</hashSHA256>
-      <sizeBytes>1980805920</sizeBytes>
-      <path>FOLDER14509408M/1/Latitude-7350-4CRFW_Win11_1.0_A10.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14509408M/1/Latitude-7350-4CRFW_Win11_1.0_A10.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="4" brandPrefix="LAT" systemId="0CBD" systemName="Latitude 7350" generation="-" rtsDate="2024-03-04T16:00:00" />
-        <System brandKey="4" brandPrefix="LAT" systemId="0CBE" systemName="Latitude 7350" generation="-" rtsDate="2024-03-04T16:00:00" />
-        <System brandKey="4" brandPrefix="LAT" systemId="0CBF" systemName="Latitude 7350" generation="-" rtsDate="2024-03-04T16:00:00" />
-        <System brandKey="4" brandPrefix="LAT" systemId="0CC0" systemName="Latitude 7350" generation="-" rtsDate="2024-03-04T16:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
       <releaseId>4CTD3</releaseId>
       <type>Win</type>
       <name>XPS-13-9340-4CTD3_Win11_1.0_A10.exe</name>
@@ -4985,35 +4984,6 @@
       <downloadUrl>https://downloads.dell.com/FOLDER14960488M/1/XPS-13-9340-4CTD3_Win11_1.0_A10.exe</downloadUrl>
       <SupportedSystems>
         <System brandKey="72" brandPrefix="XPSNOTEBOOK" systemId="0C87" systemName="XPS 13 9340" generation="-" rtsDate="2024-02-20T06:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
-      <releaseId>4DK5R</releaseId>
-      <type>Win</type>
-      <name>FCM2250-4DK5R_Win11_1.0_A07.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A07</dellVersion>
-      <dateTime>2026-07-28T04:57:01</dateTime>
-      <hashMD5>B4C43BE655299FAE3C07B5FD6FF0FD13</hashMD5>
-      <hashSHA1>81907D8ADD304099C1F631D94535275CA595DC9C</hashSHA1>
-      <hashSHA256>D9BCCCC324A2D78E316930DE2A5A43954E01FD88671850B815C49C838E1984C9</hashSHA256>
-      <sizeBytes>4123691384</sizeBytes>
-      <path>FOLDER14649137M/1/FCM2250-4DK5R_Win11_1.0_A07.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14649137M/1/FCM2250-4DK5R_Win11_1.0_A07.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="59" brandPrefix="DPMD" systemId="0D14" systemName="Dell Pro Max Micro FCM2250" rtsDate="2025-03-19T16:00:00" />
-        <System brandKey="59" brandPrefix="DPMD" systemId="0D15" systemName="Dell Pro Max Micro FCM2250" rtsDate="2025-03-19T16:00:00" />
-        <System brandKey="59" brandPrefix="DPMD" systemId="0E75" systemName="Dell Pro Max Micro FCM2250" rtsDate="2025-03-19T16:00:00" />
       </SupportedSystems>
       <SupportedOperatingSystems>
         <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
@@ -5436,34 +5406,6 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
-      <releaseId>4T5DC</releaseId>
-      <type>Win</type>
-      <name>PE11260-4T5DC_Win11_1.0_A03.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A03</dellVersion>
-      <dateTime>2026-10-13T00:53:07</dateTime>
-      <hashMD5>43EDB5F9474F87DB2765A88E8325009F</hashMD5>
-      <hashSHA1>8A1653CDABA56A8EBEA0E5ED36BCC5384DD57A78</hashSHA1>
-      <hashSHA256>6E09D10980DCB553A5F0E41C6BFCC9E367B90DD560E825E528F237B7676858BA</hashSHA256>
-      <sizeBytes>676066376</sizeBytes>
-      <path>FOLDER14924935M/1/PE11260-4T5DC_Win11_1.0_A03.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14924935M/1/PE11260-4T5DC_Win11_1.0_A03.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="55" brandPrefix="DEL" systemId="0D7D" systemName="Dell Pro Education 11 PE11260" generation="-" rtsDate="2026-02-13T06:00:00" />
-        <System brandKey="55" brandPrefix="DEL" systemId="0D7E" systemName="Dell Pro Education 11 PE11260" generation="-" rtsDate="2026-02-13T06:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
       <releaseId>4XFDC</releaseId>
       <type>Win</type>
       <name>3350-win7-A11-4XFDC.CAB</name>
@@ -5805,38 +5747,6 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
-      <releaseId>5FJYF</releaseId>
-      <type>Win</type>
-      <name>P516265-5FJYF_Win11_1.0_A01.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A01</dellVersion>
-      <dateTime>2026-09-08T01:20:27</dateTime>
-      <hashMD5>CB18FEE74F60CC5540CBFB83E41E0EB8</hashMD5>
-      <hashSHA1>F4210E1BFC7FC2463C60A1C75F7A9062A872F7C3</hashSHA1>
-      <hashSHA256>9DA6B0D0D24835C7483A86BBE8A0E631BC44600C457B7C92AF73C8FD70194482</hashSHA256>
-      <sizeBytes>1057113800</sizeBytes>
-      <path>FOLDER14857814M/1/P516265-5FJYF_Win11_1.0_A01.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14857814M/1/P516265-5FJYF_Win11_1.0_A01.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="58" brandPrefix="DPL" systemId="0E27" systemName="Dell Pro 5 16 P516265" generation="-" rtsDate="2026-05-27T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0E32" systemName="Dell Pro 5 16 P516265" generation="-" rtsDate="2026-05-27T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0E60" systemName="Dell Pro 5 16 P516265" generation="-" rtsDate="2026-05-27T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0E66" systemName="Dell Pro 5 16 P516265" generation="-" rtsDate="2026-05-27T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0E5C" systemName="Dell Pro 5 16 P516265" generation="-" rtsDate="2026-05-27T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0E6A" systemName="Dell Pro 5 16 P516265" generation="-" rtsDate="2026-05-27T16:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
       <releaseId>5FK7V</releaseId>
       <type>Win</type>
       <name>9250-Win10-A13-5FK7V.CAB</name>
@@ -6174,34 +6084,6 @@
       </SupportedSystems>
       <SupportedOperatingSystems>
         <OperatingSystem osCode="Windows8.1" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="6" minorVersion="3" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
-      <releaseId>5KX55</releaseId>
-      <type>Win</type>
-      <name>PV14250-5KX55_Win11_1.0_A04.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A04</dellVersion>
-      <dateTime>2026-10-13T00:53:07</dateTime>
-      <hashMD5>DE3B87F1B08B10623E6C2E85043BFD33</hashMD5>
-      <hashSHA1>F44AC9425A8730E188BF794627951F4E9655BBAE</hashSHA1>
-      <hashSHA256>A5179EA6842C46F2DF6FD5F8B0CED3ABCD411E4796353CF413B344C75E86D527</hashSHA256>
-      <sizeBytes>811592352</sizeBytes>
-      <path>FOLDER14938428M/1/PV14250-5KX55_Win11_1.0_A04.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14938428M/1/PV14250-5KX55_Win11_1.0_A04.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="58" brandPrefix="DPL" systemId="0DE8" systemName="Dell Pro 14 Essential PV14250" generation="-" rtsDate="2025-08-26T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0DE9" systemName="Dell Pro 14 Essential PV14250" generation="-" rtsDate="2025-08-26T16:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
       </SupportedOperatingSystems>
     </Item>
     <Item>
@@ -7862,6 +7744,33 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
+      <releaseId>7506H</releaseId>
+      <type>Win</type>
+      <name>XPS-14-9440-7506H_Win11_1.0_A11.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A11</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>D68CDFAD4EBFF31C542EACA42CC9486B</hashMD5>
+      <hashSHA1>8802C6C88063D7EC87D11A32B307095B6183A458</hashSHA1>
+      <hashSHA256>C65E5579331954F4F0CE536FBDACCB0E875B5FDC72B187F0321453AC6FC0AD00</hashSHA256>
+      <sizeBytes>2210267744</sizeBytes>
+      <path>FOLDER15202953M/1/XPS-14-9440-7506H_Win11_1.0_A11.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15202953M/1/XPS-14-9440-7506H_Win11_1.0_A11.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="72" brandPrefix="XPSNOTEBOOK" systemId="0C6B" systemName="XPS 14 9440" generation="-" rtsDate="2024-02-19T16:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
       <releaseId>75H6N</releaseId>
       <type>Win</type>
       <name>5750-75H6N_Win10_1.0_A12.exe</name>
@@ -8141,6 +8050,35 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
+      <releaseId>7D86W</releaseId>
+      <type>Win</type>
+      <name>P316265-7D86W_Win11_1.0_A02.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A02</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>CBDE9CE96B213B99D5EA9524341BB296</hashMD5>
+      <hashSHA1>E57470C2C12C6D680DB40F9EC64BB9E465F9A105</hashSHA1>
+      <hashSHA256>ACAA37008895DB1196A8A224A95CC55D3FBA8C627F3813C7807873DC4B6227BA</hashSHA256>
+      <sizeBytes>627277824</sizeBytes>
+      <path>FOLDER15180980M/1/P316265-7D86W_Win11_1.0_A02.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15180980M/1/P316265-7D86W_Win11_1.0_A02.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="58" brandPrefix="DPL" systemId="0E2A" systemName="Dell Pro 3 16 P316265" generation="-" rtsDate="2026-05-27T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0E5E" systemName="Dell Pro 3 16 P316265" generation="-" rtsDate="2026-05-27T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0E68" systemName="Dell Pro 3 16 P316265" generation="-" rtsDate="2026-05-27T16:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
       <releaseId>7D92M</releaseId>
       <type>Win</type>
       <name>XPS-16-DA16260-7D92M_Win11_1.0_A01.exe</name>
@@ -8250,6 +8188,40 @@
         <System brandKey="4" brandPrefix="LAT" systemId="0CC2" systemName="Latitude 7450" generation="-" rtsDate="2024-03-04T16:00:00" />
         <System brandKey="4" brandPrefix="LAT" systemId="0CC3" systemName="Latitude 7450" generation="-" rtsDate="2024-03-04T16:00:00" />
         <System brandKey="4" brandPrefix="LAT" systemId="0CC5" systemName="Latitude 7450" generation="-" rtsDate="2024-03-04T16:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
+      <releaseId>7HM3C</releaseId>
+      <type>Win</type>
+      <name>P514265-7HM3C_Win11_1.0_A03.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A03</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>5403C4363422144B727A44E2F33313BD</hashMD5>
+      <hashSHA1>5477A37CE8A7AC2F1140CCAD224CC964B734682C</hashSHA1>
+      <hashSHA256>C290C91E9B11917B27D75314942CD03455B2ACF30B45115055CCD4675DE9784D</hashSHA256>
+      <sizeBytes>973326232</sizeBytes>
+      <path>FOLDER15093529M/1/P514265-7HM3C_Win11_1.0_A03.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15093529M/1/P514265-7HM3C_Win11_1.0_A03.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="58" brandPrefix="DPL" systemId="0E25" systemName="Dell Pro 5 14 P514265" generation="-" rtsDate="2026-05-27T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0E31" systemName="Dell Pro 5 14 P514265" generation="-" rtsDate="2026-05-27T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0E5F" systemName="Dell Pro 5 14 P514265" generation="-" rtsDate="2026-05-27T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0E65" systemName="Dell Pro 5 14 P514265" generation="-" rtsDate="2026-05-27T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0E5B" systemName="Dell Pro 5 14 P514265" generation="-" rtsDate="2026-05-27T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0E69" systemName="Dell Pro 5 14 P514265" generation="-" rtsDate="2026-05-27T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0EFB" systemName="Dell Pro 5 14 P514265" generation="-" rtsDate="2026-05-27T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0EFE" systemName="Dell Pro 5 14 P514265" generation="-" rtsDate="2026-05-27T16:00:00" />
       </SupportedSystems>
       <SupportedOperatingSystems>
         <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
@@ -9473,6 +9445,34 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
+      <releaseId>8C3Y1</releaseId>
+      <type>Win</type>
+      <name>PVM1265-8C3Y1_Win11_1.0_A03.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A03</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>62AEF919A7BA59C51DEFE81B518F10FF</hashMD5>
+      <hashSHA1>BA01227AE56C0F2770BE33F3CC24CBA1A9F8EE04</hashSHA1>
+      <hashSHA256>2D0F4D09C0D99CCA4CC9F1BB79F5A669D21EC7299621D7DA97BA5AA12F609A05</hashSHA256>
+      <sizeBytes>888171376</sizeBytes>
+      <path>FOLDER14909503M/1/PVM1265-8C3Y1_Win11_1.0_A03.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER14909503M/1/PVM1265-8C3Y1_Win11_1.0_A03.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="57" brandPrefix="DPD" systemId="0E10" systemName="Dell Pro Essential Micro PVM1265" generation="-" rtsDate="2026-02-19T16:00:00" />
+        <System brandKey="57" brandPrefix="DPD" systemId="0E7F" systemName="Dell Pro Essential Micro PVM1265" generation="-" rtsDate="2026-02-19T16:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
       <releaseId>8CG1M</releaseId>
       <type>Win</type>
       <name>9030-win7-A08-8CG1M.CAB</name>
@@ -10404,35 +10404,6 @@
       <SupportedOperatingSystems>
         <OperatingSystem osCode="Windows8.1" osVendor="Microsoft" osArch="x86" osType="client" majorVersion="6" minorVersion="3" spMajorVersion="0" spMinorVersion="0" />
         <OperatingSystem osCode="Windows8.1" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="6" minorVersion="3" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
-      <releaseId>93CMF</releaseId>
-      <type>Win</type>
-      <name>P316265-93CMF_Win11_1.0_A01.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A01</dellVersion>
-      <dateTime>2026-09-08T01:20:27</dateTime>
-      <hashMD5>7F2AC401F8F5C90E7462FDC0B4B20570</hashMD5>
-      <hashSHA1>075E6E324566018909B913853E591E339CBC0EBA</hashSHA1>
-      <hashSHA256>460A9F9808B56D39939B38D3CACAA7500BFD55C658EF3F68F529971CF65FD941</hashSHA256>
-      <sizeBytes>697170728</sizeBytes>
-      <path>FOLDER14857566M/1/P316265-93CMF_Win11_1.0_A01.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14857566M/1/P316265-93CMF_Win11_1.0_A01.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="58" brandPrefix="DPL" systemId="0E2A" systemName="Dell Pro 3 16 P316265" generation="-" rtsDate="2026-05-27T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0E5E" systemName="Dell Pro 3 16 P316265" generation="-" rtsDate="2026-05-27T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0E68" systemName="Dell Pro 3 16 P316265" generation="-" rtsDate="2026-05-27T16:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
       </SupportedOperatingSystems>
     </Item>
     <Item>
@@ -11420,34 +11391,6 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
-      <releaseId>9V1FD</releaseId>
-      <type>Win</type>
-      <name>FCS1250-9V1FD_Win11_1.0_A06.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A06</dellVersion>
-      <dateTime>2026-07-28T04:57:01</dateTime>
-      <hashMD5>46E076CDE55DEC5734D0F7812C89AD1D</hashMD5>
-      <hashSHA1>7C93F7D13D1111704EF9A9F25594FC195C57B2DA</hashSHA1>
-      <hashSHA256>C3E5F207CCAF51C0DDB3CDCA2F996B188034D8D0983931D93C67847E5B63D1EF</hashSHA256>
-      <sizeBytes>4144228880</sizeBytes>
-      <path>FOLDER14642733M/1/FCS1250-9V1FD_Win11_1.0_A06.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14642733M/1/FCS1250-9V1FD_Win11_1.0_A06.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="59" brandPrefix="DPMD" systemId="0CFD" systemName="Dell Pro Max Slim FCS1250" rtsDate="2025-03-19T16:00:00" />
-        <System brandKey="59" brandPrefix="DPMD" systemId="0E76" systemName="Dell Pro Max Slim FCS1250" rtsDate="2025-03-19T16:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
       <releaseId>C007V</releaseId>
       <type>Win</type>
       <name>3330-win8.1-A04-C007V.CAB</name>
@@ -11895,6 +11838,33 @@
       <SupportedSystems>
         <System brandKey="4" brandPrefix="LAT" systemId="0A32" systemName="Latitude 9420" generation="X12" rtsDate="2021-04-18T16:00:00" />
         <System brandKey="4" brandPrefix="LAT" systemId="0A5B" systemName="Latitude 9420" generation="X12" rtsDate="2021-04-18T16:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
+      <releaseId>C9CYT</releaseId>
+      <type>Win</type>
+      <name>RB14250-C9CYT_Win11_1.0_A06.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A06</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>5E50C486E121DC560608847E774BB54C</hashMD5>
+      <hashSHA1>A3392C1B6FE6F2F5B9A615812763A3DAA6416B00</hashSHA1>
+      <hashSHA256>1692F72F9FC25B6ECE30DCAA4ADBBBF90B6B3A1118C1C9E25F0206F0B135A995</hashSHA256>
+      <sizeBytes>2502577160</sizeBytes>
+      <path>FOLDER15260995M/1/RB14250-C9CYT_Win11_1.0_A06.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15260995M/1/RB14250-C9CYT_Win11_1.0_A06.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="61" brandPrefix="DPRL" systemId="0CD9" systemName="Dell Pro Rugged 14 RB14250" generation="-" rtsDate="2024-10-07T16:00:00" />
       </SupportedSystems>
       <SupportedOperatingSystems>
         <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
@@ -13706,6 +13676,34 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
+      <releaseId>DV50V</releaseId>
+      <type>Win</type>
+      <name>P7x3265-DV50V_Win11_1.0_A02.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A02</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>4227BCF6CB0A9FB6B4144559AC32B1CD</hashMD5>
+      <hashSHA1>FEBA97D1C5262B5BEC0CD4BE66AC3917258D8D0F</hashSHA1>
+      <hashSHA256>6D6DFB021699240676A170087B62EE539B080812919BFF083536DADCCF38942B</hashSHA256>
+      <sizeBytes>964863008</sizeBytes>
+      <path>FOLDER15096500M/1/P7x3265-DV50V_Win11_1.0_A02.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15096500M/1/P7x3265-DV50V_Win11_1.0_A02.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="58" brandPrefix="DPL" systemId="0E22" systemName="Dell Pro 7 13 P713265/Dell Pro 7 13 2-in-1 P703265" generation="-" rtsDate="2026-05-27T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0E21" systemName="Dell Pro 7 13 P713265/Dell Pro 7 13 2-in-1 P703265" generation="-" rtsDate="2026-05-27T16:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
       <releaseId>DVXGJ</releaseId>
       <type>Win</type>
       <name>Precision-7960-Rack-DVXGJ_Win11_1.0_A09.exe</name>
@@ -14186,6 +14184,35 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
+      <releaseId>F7G1T</releaseId>
+      <type>Win</type>
+      <name>FCM2250-F7G1T_Win11_1.0_A08.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A08</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>77D30D6EEB1F9638FC9A7B067AFF959E</hashMD5>
+      <hashSHA1>28DAD3C4D40C590751965C94C0266E767B7A66A8</hashSHA1>
+      <hashSHA256>E83EBD62F35B7D1D04E245DFE2232BCA45A303A9BBA39C338AA571822FE646B3</hashSHA256>
+      <sizeBytes>2907922536</sizeBytes>
+      <path>FOLDER15269068M/1/FCM2250-F7G1T_Win11_1.0_A08.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15269068M/1/FCM2250-F7G1T_Win11_1.0_A08.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="59" brandPrefix="DPMD" systemId="0D14" systemName="Dell Pro Max Micro FCM2250" generation="-" rtsDate="2025-03-19T16:00:00" />
+        <System brandKey="59" brandPrefix="DPMD" systemId="0D15" systemName="Dell Pro Max Micro FCM2250" generation="-" rtsDate="2025-03-19T16:00:00" />
+        <System brandKey="59" brandPrefix="DPMD" systemId="0E75" systemName="Dell Pro Max Micro FCM2250" generation="-" rtsDate="2025-03-19T16:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
       <releaseId>F7V34</releaseId>
       <type>Win</type>
       <name>5510-F7V34_Win10_1.0_A11.exe</name>
@@ -14299,38 +14326,6 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
-      <releaseId>F9WXR</releaseId>
-      <type>Win</type>
-      <name>P516260-F9WXR_Win11_1.0_A03.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A03</dellVersion>
-      <dateTime>2026-09-08T01:20:27</dateTime>
-      <hashMD5>A8FBEFBED69425528FC5FA8161690FFD</hashMD5>
-      <hashSHA1>9E05AB0DC805B0F66A2964881F3A05305CBFA049</hashSHA1>
-      <hashSHA256>823A85781E8B2F35A5AE70F5100F79837A562F4A0A759F6917D2F262E6C2FA35</hashSHA256>
-      <sizeBytes>1394049776</sizeBytes>
-      <path>FOLDER14931265M/1/P516260-F9WXR_Win11_1.0_A03.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14931265M/1/P516260-F9WXR_Win11_1.0_A03.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="58" brandPrefix="DPL" systemId="0E1E" systemName="Dell Pro 5 16 P516260" generation="-" rtsDate="2026-04-29T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0E34" systemName="Dell Pro 5 16 P516260" generation="-" rtsDate="2026-04-29T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0E36" systemName="Dell Pro 5 16 P516260" generation="-" rtsDate="2026-04-29T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0E3F" systemName="Dell Pro 5 16 P516260" generation="-" rtsDate="2026-04-29T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0E3D" systemName="Dell Pro 5 16 P516260" generation="-" rtsDate="2026-04-29T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0EAB" systemName="Dell Pro 5 16 P516260" generation="-" rtsDate="2026-04-29T16:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
       <releaseId>FCN1X</releaseId>
       <type>Win</type>
       <name>3410-FCN1X_Win10_1.0_A14.exe</name>
@@ -14438,6 +14433,39 @@
       </SupportedSystems>
       <SupportedOperatingSystems>
         <OperatingSystem osCode="Windows10" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
+      <releaseId>FDN5Y</releaseId>
+      <type>Win</type>
+      <name>P516265-FDN5Y_Win11_1.0_A02.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A02</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>D540E8BF6D5FE19866EC090A0D23D5B9</hashMD5>
+      <hashSHA1>CFD178343763528DBB3E415F548CF32A268AB280</hashSHA1>
+      <hashSHA256>C5A5EA558AB2F40FD797681DD6CFD5C83675CA022028E3FA8A5B6C12AB19E99C</hashSHA256>
+      <sizeBytes>973734360</sizeBytes>
+      <path>FOLDER15177203M/1/P516265-FDN5Y_Win11_1.0_A02.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15177203M/1/P516265-FDN5Y_Win11_1.0_A02.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="58" brandPrefix="DPL" systemId="0E27" systemName="Dell Pro 5 16 P516265" generation="-" rtsDate="2026-05-27T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0E32" systemName="Dell Pro 5 16 P516265" generation="-" rtsDate="2026-05-27T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0E60" systemName="Dell Pro 5 16 P516265" generation="-" rtsDate="2026-05-27T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0E66" systemName="Dell Pro 5 16 P516265" generation="-" rtsDate="2026-05-27T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0E5C" systemName="Dell Pro 5 16 P516265" generation="-" rtsDate="2026-05-27T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0E6A" systemName="Dell Pro 5 16 P516265" generation="-" rtsDate="2026-05-27T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0EFC" systemName="Dell Pro 5 16 P516265" generation="-" rtsDate="2026-05-27T16:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
       </SupportedOperatingSystems>
     </Item>
     <Item>
@@ -16644,37 +16672,6 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
-      <releaseId>HJTM6</releaseId>
-      <type>Win</type>
-      <name>QxS1250-HJTM6_Win11_1.0_A06.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A06</dellVersion>
-      <dateTime>2026-07-28T04:57:01</dateTime>
-      <hashMD5>6C4181F2FF8D8DA4DBAE85CBF5FE7BEA</hashMD5>
-      <hashSHA1>C59888B978995C48A2B211FE4295E07641D07801</hashSHA1>
-      <hashSHA256>453B12EA91D9C03CA0345F0F6CAB0E6737743EB7B04FA8504387BDED8512E256</hashSHA256>
-      <sizeBytes>4139590424</sizeBytes>
-      <path>FOLDER14643760M/1/QxS1250-HJTM6_Win11_1.0_A06.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14643760M/1/QxS1250-HJTM6_Win11_1.0_A06.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="57" brandPrefix="DPD" systemId="0D07" systemName="Dell Pro Slim Plus QBS1250/Dell Pro Slim QCS1250" rtsDate="2025-03-19T16:00:00" />
-        <System brandKey="57" brandPrefix="DPD" systemId="0D09" systemName="Dell Pro Slim Plus QBS1250/Dell Pro Slim QCS1250" rtsDate="2025-03-19T16:00:00" />
-        <System brandKey="57" brandPrefix="DPD" systemId="0D1C" systemName="Dell Pro Slim Plus QBS1250/Dell Pro Slim QCS1250" rtsDate="2025-03-19T16:00:00" />
-        <System brandKey="57" brandPrefix="DPD" systemId="0E70" systemName="Dell Pro Slim Plus QBS1250/Dell Pro Slim QCS1250" rtsDate="2025-03-19T16:00:00" />
-        <System brandKey="57" brandPrefix="DPD" systemId="0E71" systemName="Dell Pro Slim Plus QBS1250/Dell Pro Slim QCS1250" rtsDate="2025-03-19T16:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
       <releaseId>HM7VY</releaseId>
       <type>Win</type>
       <name>3190 2-in-1-win10-A11-HM7VY.CAB</name>
@@ -18169,6 +18166,33 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
+      <releaseId>JKF8N</releaseId>
+      <type>Win</type>
+      <name>Precision-3590-JKF8N_Win11_1.0_A12.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A12</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>EFDFC6D26C2C8AF4AD4B89ACBD27F69A</hashMD5>
+      <hashSHA1>FC5874AF3364C8DD917102B34BAE1B3175CCAC99</hashSHA1>
+      <hashSHA256>73A37631F147480963FA9B408C983E701DE138127E8C857193F30C02F76D4D16</hashSHA256>
+      <sizeBytes>3017860744</sizeBytes>
+      <path>FOLDER15309545M/1/Precision-3590-JKF8N_Win11_1.0_A12.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15309545M/1/Precision-3590-JKF8N_Win11_1.0_A12.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="11" brandPrefix="PRE" systemId="0CBA" systemName="Precision 3590" generation="-" rtsDate="2024-03-05T07:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
       <releaseId>JMHNT</releaseId>
       <type>Win</type>
       <name>5520-win7-A11-JMHNT.CAB</name>
@@ -18422,6 +18446,33 @@
       <SupportedOperatingSystems>
         <OperatingSystem osCode="Windows7" osVendor="Microsoft" osArch="x86" osType="client" majorVersion="6" minorVersion="1" spMajorVersion="0" spMinorVersion="0" />
         <OperatingSystem osCode="Windows7" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="6" minorVersion="1" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
+      <releaseId>JT0XJ</releaseId>
+      <type>Win</type>
+      <name>PE14260-JT0XJ_Win11_1.0_A04.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A04</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>3B63152D29D392E8A0B53A89586535CC</hashMD5>
+      <hashSHA1>5FF33355ACFEC6A7E18652BBE3E27228FC12630E</hashSHA1>
+      <hashSHA256>66E981DEBFE1431DA98FEB394F47F754E6B5932FAFED3427E8959051518C8C62</hashSHA256>
+      <sizeBytes>661460384</sizeBytes>
+      <path>FOLDER15198669M/1/PE14260-JT0XJ_Win11_1.0_A04.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15198669M/1/PE14260-JT0XJ_Win11_1.0_A04.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="55" brandPrefix="DEL" systemId="0DED" systemName="Dell Pro Education 14 PE14260" generation="-" rtsDate="2026-02-13T05:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
       </SupportedOperatingSystems>
     </Item>
     <Item>
@@ -18931,33 +18982,6 @@
       <SupportedOperatingSystems>
         <OperatingSystem osCode="Windows7" osVendor="Microsoft" osArch="x86" osType="client" majorVersion="6" minorVersion="1" spMajorVersion="0" spMinorVersion="0" />
         <OperatingSystem osCode="Windows7" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="6" minorVersion="1" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
-      <releaseId>KCV6V</releaseId>
-      <type>Win</type>
-      <name>PW516260-KCV6V_Win11_1.0_A02.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A02</dellVersion>
-      <dateTime>2026-09-08T01:20:27</dateTime>
-      <hashMD5>0593B26246C55F8E3EAB189CCF439737</hashMD5>
-      <hashSHA1>415D57CDAC02664FFF3F177300AF642EBABA32D8</hashSHA1>
-      <hashSHA256>1CACB2A2594C37540796962492F5B6DF7DE54F2ED9BC3B8803BE911B87C8D62B</hashSHA256>
-      <sizeBytes>1362005360</sizeBytes>
-      <path>FOLDER14809626M/1/PW516260-KCV6V_Win11_1.0_A02.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14809626M/1/PW516260-KCV6V_Win11_1.0_A02.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="60" brandPrefix="DPML" systemId="0E20" systemName="Dell Pro Precision 5 16S PW516260" generation="-" rtsDate="2026-05-27T16:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
       </SupportedOperatingSystems>
     </Item>
     <Item>
@@ -20731,6 +20755,34 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
+      <releaseId>MR4HH</releaseId>
+      <type>Win</type>
+      <name>DT1265-MR4HH_Win11_1.0_A04.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A04</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>695E337A2DF12A1EC6FB42C85E8C473F</hashMD5>
+      <hashSHA1>D7013A9856862479FAEB2E1D7C6C46D43179CF02</hashSHA1>
+      <hashSHA256>0FF5A985822C2DC93108527E762C3C422C2DD3685FB81FEFF944FEA50CA9E5D0</hashSHA256>
+      <sizeBytes>2068851664</sizeBytes>
+      <path>FOLDER15198625M/1/DT1265-MR4HH_Win11_1.0_A04.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15198625M/1/DT1265-MR4HH_Win11_1.0_A04.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="54" brandPrefix="DD" systemId="0E0D" systemName="Dell Tower DT1265" generation="-" rtsDate="2026-02-19T16:00:00" />
+        <System brandKey="54" brandPrefix="DD" systemId="0E7C" systemName="Dell Tower DT1265" generation="-" rtsDate="2026-02-19T16:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
       <releaseId>MRTRP</releaseId>
       <type>Win</type>
       <name>2110-xp-A05-MRTRP.CAB</name>
@@ -21632,6 +21684,33 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
+      <releaseId>NF85X</releaseId>
+      <type>Win</type>
+      <name>PW516265-NF85X_Win11_1.0_A02.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A02</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>8B850C6F715B7911A88D6587ED070156</hashMD5>
+      <hashSHA1>37DBCB1DC217356C4027ACDD77995C84BCE0E643</hashSHA1>
+      <hashSHA256>9224DD7A852C5073FE8F8B03A6B5940ED01CC5E1A25AFDB749BC32F4514E2C67</hashSHA256>
+      <sizeBytes>970231152</sizeBytes>
+      <path>FOLDER15096479M/1/PW516265-NF85X_Win11_1.0_A02.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15096479M/1/PW516265-NF85X_Win11_1.0_A02.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="60" brandPrefix="DPML" systemId="0E28" systemName="Dell Pro Precision 5 16S PW516265" generation="-" rtsDate="2026-05-27T16:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
       <releaseId>NGHP5</releaseId>
       <type>Win</type>
       <name>3431-win11-A00-NGHP5.CAB</name>
@@ -21909,34 +21988,6 @@
       <SupportedOperatingSystems>
         <OperatingSystem osCode="Windows8" osVendor="Microsoft" osArch="x86" osType="client" majorVersion="6" minorVersion="2" spMajorVersion="0" spMinorVersion="0" />
         <OperatingSystem osCode="Windows8" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="6" minorVersion="2" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
-      <releaseId>NMV3M</releaseId>
-      <type>Win</type>
-      <name>XPS-13-9350-NMV3M_Win11_1.0_A03.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A03</dellVersion>
-      <dateTime>2026-03-09T04:05:31</dateTime>
-      <hashMD5>9CC2108CA0CFC7FE28B2E096748803A3</hashMD5>
-      <hashSHA1>4C2307619437C9CECD6E4824D201C45C92964336</hashSHA1>
-      <hashSHA256>FDDB7C28791367B4B3753CB0E7660E83C6F71930BCF89F8E5D48C617336AA58F</hashSHA256>
-      <sizeBytes>962391864</sizeBytes>
-      <path>FOLDER14169627M/1/XPS-13-9350-NMV3M_Win11_1.0_A03.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14169627M/1/XPS-13-9350-NMV3M_Win11_1.0_A03.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="72" brandPrefix="XPSNOTEBOOK" systemId="0CC9" systemName="XPS 13 9350" rtsDate="2024-09-10T05:00:00" />
-        <System brandKey="72" brandPrefix="XPSNOTEBOOK" systemId="0DAB" systemName="XPS 13 9350" rtsDate="2024-09-10T05:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
       </SupportedOperatingSystems>
     </Item>
     <Item>
@@ -23039,33 +23090,6 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
-      <releaseId>PF09Y</releaseId>
-      <type>Win</type>
-      <name>Precision-3590-PF09Y_Win11_1.0_A11.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A11</dellVersion>
-      <dateTime>2026-05-25T04:46:52</dateTime>
-      <hashMD5>89CB75C5D8FEF6492E92345B313B66EF</hashMD5>
-      <hashSHA1>7239907227D187364FB2A454EA59805A6FFC9CF5</hashSHA1>
-      <hashSHA256>D8CCEF4CEEC74C4D99C4219EF7E6BE7818DE2A75DCA7B07AC95B2C2F40AC4C77</hashSHA256>
-      <sizeBytes>2984962792</sizeBytes>
-      <path>FOLDER14573825M/1/Precision-3590-PF09Y_Win11_1.0_A11.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14573825M/1/Precision-3590-PF09Y_Win11_1.0_A11.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="11" brandPrefix="PRE" systemId="0CBA" systemName="Precision 3590" rtsDate="2024-03-05T07:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
       <releaseId>PFXP1</releaseId>
       <type>Win</type>
       <name>E6420 XFR-win7-A01-PFXP1.CAB</name>
@@ -23295,64 +23319,6 @@
       </SupportedSystems>
       <SupportedOperatingSystems>
         <OperatingSystem osCode="Windows10" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
-      <releaseId>PKJTY</releaseId>
-      <type>Win</type>
-      <name>P7x3265-PKJTY_Win11_1.0_A01.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A01</dellVersion>
-      <dateTime>2026-09-22T02:46:29</dateTime>
-      <hashMD5>8F269AB52ECE68B4160B0CCB46463066</hashMD5>
-      <hashSHA1>C7C09535A1A1F23C3718191469CE352B64ED3569</hashSHA1>
-      <hashSHA256>F3C9C7A8CFC27254290922E2E4AB3BF79009FAF9A262CB6B912599CE8B6BFDE0</hashSHA256>
-      <sizeBytes>1055205104</sizeBytes>
-      <path>FOLDER14830868M/1/P7x3265-PKJTY_Win11_1.0_A01.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14830868M/1/P7x3265-PKJTY_Win11_1.0_A01.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="58" brandPrefix="DPL" systemId="0E22" systemName="Dell Pro 7 13 P713265/Dell Pro 7 13 2-in-1 P703265" generation="-" rtsDate="2026-05-27T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0E21" systemName="Dell Pro 7 13 P713265/Dell Pro 7 13 2-in-1 P703265" generation="-" rtsDate="2026-05-27T16:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
-      <releaseId>PKT5X</releaseId>
-      <type>Win</type>
-      <name>P314265-PKT5X_Win11_1.0_A02.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A02</dellVersion>
-      <dateTime>2026-11-23T06:38:31</dateTime>
-      <hashMD5>7F0445950FAE069F30A66B1266EF3340</hashMD5>
-      <hashSHA1>6DE1BA540D823152C4A342AF6CC35FE12407ABEF</hashSHA1>
-      <hashSHA256>21C1B340FF73AAAF08E250CFEE4C39EA135A96AB7E31A0A07648C49038305D43</hashSHA256>
-      <sizeBytes>627255232</sizeBytes>
-      <path>FOLDER15180981M/1/P314265-PKT5X_Win11_1.0_A02.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER15180981M/1/P314265-PKT5X_Win11_1.0_A02.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="58" brandPrefix="DPL" systemId="0E29" systemName="Dell Pro 3 14 P314265" generation="-" rtsDate="2026-05-27T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0E5D" systemName="Dell Pro 3 14 P314265" generation="-" rtsDate="2026-05-27T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0E67" systemName="Dell Pro 3 14 P314265" generation="-" rtsDate="2026-05-27T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0EFD" systemName="Dell Pro 3 14 P314265" generation="-" rtsDate="2026-05-27T16:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
       </SupportedOperatingSystems>
     </Item>
     <Item>
@@ -23803,6 +23769,37 @@
       </SupportedSystems>
       <SupportedOperatingSystems>
         <OperatingSystem osCode="Windows10" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
+      <releaseId>PX3R1</releaseId>
+      <type>Win</type>
+      <name>QxS1250-PX3R1_Win11_1.0_A07.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A07</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>629E016D6F54F5468F1A99F9C4E6B8EB</hashMD5>
+      <hashSHA1>7A0AE862CE0971485293277A8A57E44D6AA93722</hashSHA1>
+      <hashSHA256>675027E90646C59E527CA369B707B8845DCB478962888A10F1A5F2E429DA3E87</hashSHA256>
+      <sizeBytes>2841897864</sizeBytes>
+      <path>FOLDER15065235M/1/QxS1250-PX3R1_Win11_1.0_A07.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15065235M/1/QxS1250-PX3R1_Win11_1.0_A07.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="57" brandPrefix="DPD" systemId="0D07" systemName="Dell Pro Slim Plus QBS1250/Dell Pro Slim QCS1250" generation="-" rtsDate="2025-03-19T16:00:00" />
+        <System brandKey="57" brandPrefix="DPD" systemId="0D09" systemName="Dell Pro Slim Plus QBS1250/Dell Pro Slim QCS1250" generation="-" rtsDate="2025-03-19T16:00:00" />
+        <System brandKey="57" brandPrefix="DPD" systemId="0D1C" systemName="Dell Pro Slim Plus QBS1250/Dell Pro Slim QCS1250" generation="-" rtsDate="2025-03-19T16:00:00" />
+        <System brandKey="57" brandPrefix="DPD" systemId="0E70" systemName="Dell Pro Slim Plus QBS1250/Dell Pro Slim QCS1250" generation="-" rtsDate="2025-03-19T16:00:00" />
+        <System brandKey="57" brandPrefix="DPD" systemId="0E71" systemName="Dell Pro Slim Plus QBS1250/Dell Pro Slim QCS1250" generation="-" rtsDate="2025-03-19T16:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
       </SupportedOperatingSystems>
     </Item>
     <Item>
@@ -24338,6 +24335,36 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
+      <releaseId>R5T9V</releaseId>
+      <type>Win</type>
+      <name>Latitude-7350-R5T9V_Win11_1.0_A11.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A11</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>5132F2D0C6B07084796F585D3937AA79</hashMD5>
+      <hashSHA1>A567106D3C3ECCC2D5BFFC4D45666A06D73D0096</hashSHA1>
+      <hashSHA256>9F497AE729E2818433B9DAB08F3BADB64E82AA8FFADDBABF4C1FB5E834C051CD</hashSHA256>
+      <sizeBytes>2034217728</sizeBytes>
+      <path>FOLDER15096564M/1/Latitude-7350-R5T9V_Win11_1.0_A11.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15096564M/1/Latitude-7350-R5T9V_Win11_1.0_A11.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="4" brandPrefix="LAT" systemId="0CBD" systemName="Latitude 7350" generation="-" rtsDate="2024-03-04T16:00:00" />
+        <System brandKey="4" brandPrefix="LAT" systemId="0CBE" systemName="Latitude 7350" generation="-" rtsDate="2024-03-04T16:00:00" />
+        <System brandKey="4" brandPrefix="LAT" systemId="0CBF" systemName="Latitude 7350" generation="-" rtsDate="2024-03-04T16:00:00" />
+        <System brandKey="4" brandPrefix="LAT" systemId="0CC0" systemName="Latitude 7350" generation="-" rtsDate="2024-03-04T16:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
       <releaseId>R5TMH</releaseId>
       <type>Win</type>
       <name>R5500-vista-A01-R5TMH.CAB</name>
@@ -24507,6 +24534,36 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
+      <releaseId>R9KG0</releaseId>
+      <type>Win</type>
+      <name>P314265-R9KG0_Win11_1.0_A03.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A03</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>6D496EEDFEACC45CD1D797D16A2E3540</hashMD5>
+      <hashSHA1>4084312CC5B40CB2A96482017788648DD6740716</hashSHA1>
+      <hashSHA256>E2492C77A1D9C4F82AF8F7D194CF7C7EF21B79D5C2FEABB42CD02942EB2257F1</hashSHA256>
+      <sizeBytes>658213640</sizeBytes>
+      <path>FOLDER15094118M/1/P314265-R9KG0_Win11_1.0_A03.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15094118M/1/P314265-R9KG0_Win11_1.0_A03.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="58" brandPrefix="DPL" systemId="0E29" systemName="Dell Pro 3 14 P314265" generation="-" rtsDate="2026-05-27T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0E5D" systemName="Dell Pro 3 14 P314265" generation="-" rtsDate="2026-05-27T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0E67" systemName="Dell Pro 3 14 P314265" generation="-" rtsDate="2026-05-27T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0EFD" systemName="Dell Pro 3 14 P314265" generation="-" rtsDate="2026-05-27T16:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
       <releaseId>R9MXR</releaseId>
       <type>Win</type>
       <name>E6230-win7-A11-R9MXR.CAB</name>
@@ -24533,6 +24590,33 @@
       <SupportedOperatingSystems>
         <OperatingSystem osCode="Windows7" osVendor="Microsoft" osArch="x86" osType="client" majorVersion="6" minorVersion="1" spMajorVersion="0" spMinorVersion="0" />
         <OperatingSystem osCode="Windows7" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="6" minorVersion="1" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
+      <releaseId>RCCMD</releaseId>
+      <type>Win</type>
+      <name>PW516260-RCCMD_Win11_1.0_A03.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A03</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>613E1F29DB10DCB204F230B75E299ED3</hashMD5>
+      <hashSHA1>764F135FEF7242CD2A1DFF5EE6F1B288BDA91889</hashSHA1>
+      <hashSHA256>CCA84CA21B3DF771434E4747366C965BBDE997FA818AD6DCBC97D4FE61680DAE</hashSHA256>
+      <sizeBytes>1394786752</sizeBytes>
+      <path>FOLDER15094228M/1/PW516260-RCCMD_Win11_1.0_A03.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15094228M/1/PW516260-RCCMD_Win11_1.0_A03.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="60" brandPrefix="DPML" systemId="0E20" systemName="Dell Pro Precision 5 16S PW516260" generation="-" rtsDate="2026-05-27T16:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
       </SupportedOperatingSystems>
     </Item>
     <Item>
@@ -25353,33 +25437,6 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
-      <releaseId>RY4PC</releaseId>
-      <type>Win</type>
-      <name>RA13250-RY4PC_Win11_1.0_A05.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A05</dellVersion>
-      <dateTime>2026-03-09T04:11:11</dateTime>
-      <hashMD5>34FD78D4AC4A2E32AC64FA6A23E62BCB</hashMD5>
-      <hashSHA1>A19629E21D2CC072E307CBDC5EF09EF8710DA607</hashSHA1>
-      <hashSHA256>63BD8D13F83B9AD49F9BE6BD6652D0D2CBC55B6EF1C8B63C6008D7E005285990</hashSHA256>
-      <sizeBytes>1515711792</sizeBytes>
-      <path>FOLDER14186895M/1/RA13250-RY4PC_Win11_1.0_A05.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14186895M/1/RA13250-RY4PC_Win11_1.0_A05.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="61" brandPrefix="DPRL" systemId="0CDA" systemName="Dell Pro Rugged 13 RA13250" rtsDate="2024-10-07T16:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
       <releaseId>T028Y</releaseId>
       <type>Win</type>
       <name>E5500-vista-A04-T028Y.CAB</name>
@@ -25632,33 +25689,6 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
-      <releaseId>T5RD1</releaseId>
-      <type>Win</type>
-      <name>PW516265-T5RD1_Win11_1.0_A01.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A01</dellVersion>
-      <dateTime>2026-09-22T02:46:29</dateTime>
-      <hashMD5>80A183167A4C61C86B369E68C02E11E1</hashMD5>
-      <hashSHA1>D2D4BF5004702AA071A165FC231789DC425EA8C8</hashSHA1>
-      <hashSHA256>C8AC2E8D9862CC8C840BE4A7688543DF0546C949D826F32B2674742AEC0F457F</hashSHA256>
-      <sizeBytes>1057115752</sizeBytes>
-      <path>FOLDER14830112M/1/PW516265-T5RD1_Win11_1.0_A01.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14830112M/1/PW516265-T5RD1_Win11_1.0_A01.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="60" brandPrefix="DPML" systemId="0E28" systemName="Dell Pro Precision 5 16S PW516265" generation="-" rtsDate="2026-05-27T16:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
       <releaseId>T77KG</releaseId>
       <type>Win</type>
       <name>5401-T77KG_Win11_1.0_A00.exe</name>
@@ -25875,34 +25905,6 @@
       <downloadUrl>https://downloads.dell.com/FOLDER11657897M/1/Precision-3470-T93JX_Win11_1.0_A02.exe</downloadUrl>
       <SupportedSystems>
         <System brandKey="11" brandPrefix="PRE" systemId="0BC1" systemName="Precision 3470" rtsDate="2022-04-27T16:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
-      <releaseId>T99VW</releaseId>
-      <type>Win</type>
-      <name>PVM1265-T99VW_Win11_1.0_A02.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A02</dellVersion>
-      <dateTime>2026-08-11T01:07:36</dateTime>
-      <hashMD5>B0EB78A0E729FD5564261CB1E71B6C6A</hashMD5>
-      <hashSHA1>A51674EC9891777BB6AD71A19E0EA8D524FD1174</hashSHA1>
-      <hashSHA256>4CD7337D724091197083F50234FFA8545187FACA9273065F72F1FE8595B08D69</hashSHA256>
-      <sizeBytes>1003361656</sizeBytes>
-      <path>FOLDER14873881M/1/PVM1265-T99VW_Win11_1.0_A02.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14873881M/1/PVM1265-T99VW_Win11_1.0_A02.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="57" brandPrefix="DPD" systemId="0E10" systemName="Dell Pro Essential Micro PVM1265" generation="-" rtsDate="2026-02-19T16:00:00" />
-        <System brandKey="57" brandPrefix="DPD" systemId="0E7F" systemName="Dell Pro Essential Micro PVM1265" generation="-" rtsDate="2026-02-19T16:00:00" />
       </SupportedSystems>
       <SupportedOperatingSystems>
         <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
@@ -26412,33 +26414,6 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
-      <releaseId>TRC98</releaseId>
-      <type>Win</type>
-      <name>RA00260-TRC98_Win11_1.0_A04.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A04</dellVersion>
-      <dateTime>2026-10-13T00:53:07</dateTime>
-      <hashMD5>065B3211E385806E1CAB83247763894D</hashMD5>
-      <hashSHA1>5747F7946D0294BF12A8AED2A6D5F844665F77AD</hashSHA1>
-      <hashSHA256>DEA07DD47144CF82D7A23C49241354136EA465B9CDCE8F9FC7B895D10448E006</hashSHA256>
-      <sizeBytes>1224242208</sizeBytes>
-      <path>FOLDER14938928M/1/RA00260-TRC98_Win11_1.0_A04.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14938928M/1/RA00260-TRC98_Win11_1.0_A04.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="61" brandPrefix="DPRL" systemId="0D66" systemName="Dell Pro Rugged 10 Tablet RA00260" generation="-" rtsDate="2025-10-06T16:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
       <releaseId>TRD77</releaseId>
       <type>Win</type>
       <name>M3800-win8.1-A06-TRD77.CAB</name>
@@ -26921,6 +26896,33 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
+      <releaseId>V4N33</releaseId>
+      <type>Win</type>
+      <name>RA13250-V4N33_Win11_1.0_A06.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A06</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>F9D9C09DE29F3EB230D227BE931E0C8C</hashMD5>
+      <hashSHA1>43524D20661F0422685C03F50F1FC9DDFE11C8F2</hashSHA1>
+      <hashSHA256>5023170A08AD48B0AD28E96988431651BE7F02760E7E284FBBEDC29679610627</hashSHA256>
+      <sizeBytes>1420402536</sizeBytes>
+      <path>FOLDER15199188M/1/RA13250-V4N33_Win11_1.0_A06.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15199188M/1/RA13250-V4N33_Win11_1.0_A06.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="61" brandPrefix="DPRL" systemId="0CDA" systemName="Dell Pro Rugged 13 RA13250" generation="-" rtsDate="2024-10-07T16:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
       <releaseId>V6126</releaseId>
       <type>Win</type>
       <name>3240 AIO-win7-A11-V6126.CAB</name>
@@ -27341,6 +27343,34 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
+      <releaseId>VDKX4</releaseId>
+      <type>Win</type>
+      <name>XPS-13-9350-VDKX4_Win11_1.0_A04.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A04</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>EF2B309989E6540CB9D0EA2D46A49457</hashMD5>
+      <hashSHA1>A15AB81551153572B029EA80C7FBA536268132B2</hashSHA1>
+      <hashSHA256>CAA624E332857472BB8D1089BA318A9E0DDF5982DD71910F4E3E931DD0C11BCF</hashSHA256>
+      <sizeBytes>1122693328</sizeBytes>
+      <path>FOLDER15197001M/1/XPS-13-9350-VDKX4_Win11_1.0_A04.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15197001M/1/XPS-13-9350-VDKX4_Win11_1.0_A04.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="72" brandPrefix="XPSNOTEBOOK" systemId="0CC9" systemName="XPS 13 9350" generation="-" rtsDate="2024-09-10T05:00:00" />
+        <System brandKey="72" brandPrefix="XPSNOTEBOOK" systemId="0DAB" systemName="XPS 13 9350" generation="-" rtsDate="2024-09-10T05:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
       <releaseId>VFHNM</releaseId>
       <type>Win</type>
       <name>T5600-win10-A01-VFHNM.CAB</name>
@@ -27396,40 +27426,6 @@
       <SupportedOperatingSystems>
         <OperatingSystem osCode="Windows7" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="6" minorVersion="1" spMajorVersion="0" spMinorVersion="0" />
         <OperatingSystem osCode="Windows7" osVendor="Microsoft" osArch="x86" osType="client" majorVersion="6" minorVersion="1" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
-      <releaseId>VGHVD</releaseId>
-      <type>Win</type>
-      <name>P514265-VGHVD_Win11_1.0_A02.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A02</dellVersion>
-      <dateTime>2026-11-23T06:38:31</dateTime>
-      <hashMD5>E6CA342ECDD667A1D9A6E0055D4DB4A0</hashMD5>
-      <hashSHA1>7491FE7B29E34EEEB85B47705E1A67CD252DF315</hashSHA1>
-      <hashSHA256>9D1DA854FAD3A1DB2153D8A5FFEA79641376EC666B39581DA425C958C2B2B8C4</hashSHA256>
-      <sizeBytes>973578664</sizeBytes>
-      <path>FOLDER15177101M/1/P514265-VGHVD_Win11_1.0_A02.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER15177101M/1/P514265-VGHVD_Win11_1.0_A02.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="58" brandPrefix="DPL" systemId="0E25" systemName="Dell Pro 5 14 P514265" generation="-" rtsDate="2026-05-27T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0E31" systemName="Dell Pro 5 14 P514265" generation="-" rtsDate="2026-05-27T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0E5F" systemName="Dell Pro 5 14 P514265" generation="-" rtsDate="2026-05-27T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0E65" systemName="Dell Pro 5 14 P514265" generation="-" rtsDate="2026-05-27T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0E5B" systemName="Dell Pro 5 14 P514265" generation="-" rtsDate="2026-05-27T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0E69" systemName="Dell Pro 5 14 P514265" generation="-" rtsDate="2026-05-27T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0EFB" systemName="Dell Pro 5 14 P514265" generation="-" rtsDate="2026-05-27T16:00:00" />
-        <System brandKey="58" brandPrefix="DPL" systemId="0EFE" systemName="Dell Pro 5 14 P514265" generation="-" rtsDate="2026-05-27T16:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
       </SupportedOperatingSystems>
     </Item>
     <Item>
@@ -29960,33 +29956,6 @@
       </SupportedOperatingSystems>
     </Item>
     <Item>
-      <releaseId>XHT33</releaseId>
-      <type>Win</type>
-      <name>RB14250-XHT33_Win11_1.0_A05.exe</name>
-      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
-1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
-2) Create a system-level optimized deployment sequence
-3) Setup an appropriate boot control sequence.
-4) Optimize the deployment of targeted system-specific driver packages.</description>
-      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
-      <format>exe</format>
-      <vendorVersion>1.0</vendorVersion>
-      <dellVersion>A05</dellVersion>
-      <dateTime>2026-03-09T04:11:11</dateTime>
-      <hashMD5>5313428F90596B31D0337AF47EB8FCE3</hashMD5>
-      <hashSHA1>2D065F9D9940160D0553BF9DF5D0BC9F3BE02F81</hashSHA1>
-      <hashSHA256>7C2F3B146D3C1994BE86A26364D5416EC64C68EFE42CF54C67A2C68E1856558C</hashSHA256>
-      <sizeBytes>2301459912</sizeBytes>
-      <path>FOLDER14274805M/1/RB14250-XHT33_Win11_1.0_A05.exe</path>
-      <downloadUrl>https://downloads.dell.com/FOLDER14274805M/1/RB14250-XHT33_Win11_1.0_A05.exe</downloadUrl>
-      <SupportedSystems>
-        <System brandKey="61" brandPrefix="DPRL" systemId="0CD9" systemName="Dell Pro Rugged 14 RB14250" rtsDate="2024-10-07T16:00:00" />
-      </SupportedSystems>
-      <SupportedOperatingSystems>
-        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
-      </SupportedOperatingSystems>
-    </Item>
-    <Item>
       <releaseId>XHT68</releaseId>
       <type>Win</type>
       <name>M2400-xp-A03-XHT68.CAB</name>
@@ -31546,6 +31515,38 @@
       <SupportedOperatingSystems>
         <OperatingSystem osCode="Windows7" osVendor="Microsoft" osArch="x86" osType="client" majorVersion="6" minorVersion="1" spMajorVersion="0" spMinorVersion="0" />
         <OperatingSystem osCode="Windows7" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="6" minorVersion="1" spMajorVersion="0" spMinorVersion="0" />
+      </SupportedOperatingSystems>
+    </Item>
+    <Item>
+      <releaseId>YKJMM</releaseId>
+      <type>Win</type>
+      <name>P516260-YKJMM_Win11_1.0_A04.exe</name>
+      <description>With the Dell Command Deploy Driver Packs, an I/T Administrator can perform the following tasks:
+1) Use Microsoft Windows OS-based PnP enumeration capabilities to install drivers for applicable devices
+2) Create a system-level optimized deployment sequence
+3) Setup an appropriate boot control sequence.
+4) Optimize the deployment of targeted system-specific driver packages.</description>
+      <importantInfo>Please visit http://Dell.com/Command for additional help on using CABs for OS Deployment.</importantInfo>
+      <format>exe</format>
+      <vendorVersion>1.0</vendorVersion>
+      <dellVersion>A04</dellVersion>
+      <dateTime>2026-12-07T23:43:58</dateTime>
+      <hashMD5>FB27BE00ED456D5B9A90A9741E84A0E7</hashMD5>
+      <hashSHA1>AAD3D880708A34B384430706B4DCB010FFCB973F</hashSHA1>
+      <hashSHA256>FFC85710562862BE71D2C83F7D2D25F202B10B7DEB8B12FA733FA9061A57012E</hashSHA256>
+      <sizeBytes>1438458096</sizeBytes>
+      <path>FOLDER15095092M/1/P516260-YKJMM_Win11_1.0_A04.exe</path>
+      <downloadUrl>https://downloads.dell.com/FOLDER15095092M/1/P516260-YKJMM_Win11_1.0_A04.exe</downloadUrl>
+      <SupportedSystems>
+        <System brandKey="58" brandPrefix="DPL" systemId="0E1E" systemName="Dell Pro 5 16 P516260" generation="-" rtsDate="2026-04-29T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0E34" systemName="Dell Pro 5 16 P516260" generation="-" rtsDate="2026-04-29T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0E36" systemName="Dell Pro 5 16 P516260" generation="-" rtsDate="2026-04-29T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0E3F" systemName="Dell Pro 5 16 P516260" generation="-" rtsDate="2026-04-29T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0E3D" systemName="Dell Pro 5 16 P516260" generation="-" rtsDate="2026-04-29T16:00:00" />
+        <System brandKey="58" brandPrefix="DPL" systemId="0EAB" systemName="Dell Pro 5 16 P516260" generation="-" rtsDate="2026-04-29T16:00:00" />
+      </SupportedSystems>
+      <SupportedOperatingSystems>
+        <OperatingSystem osCode="Windows11" osVendor="Microsoft" osArch="x64" osType="client" majorVersion="10" minorVersion="0" spMajorVersion="0" spMinorVersion="0" />
       </SupportedOperatingSystems>
     </Item>
     <Item>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<DellCatalog schemaVersion="1" generatedAtUtc="2026-12-09T15:38:05Z" category="WinPE">
-  <Source catalogXmlFile="DriverPackCatalog.xml" catalogXmlSha256="9b09fac016423fd075a8c207e46608a5e71a38f0734dcdb047705c40191651f2" name="Dell Driver Pack Catalog" catalogCabUri="https://downloads.dell.com/catalog/DriverPackCatalog.cab" catalogCabSha256="44998e8a2e4de711887cbcecea491c01b2eb8f49da925fc5d1afae503b8ed78e" />
-  <CatalogMetadata schemaVersion="2.3" baseLocation="downloads.dell.com" baseLocationAccessProtocols="HTTP FTP" dateTime="2026-11-24T05:05:54" version="2026.11.04" />
+<DellCatalog schemaVersion="1" generatedAtUtc="2026-12-10T17:22:39Z" category="WinPE">
+  <Source catalogCabUri="https://downloads.dell.com/catalog/DriverPackCatalog.cab" name="Dell Driver Pack Catalog" catalogCabSha256="a87b2bb8dc259aef39b82d4c8c82feafe5e4078654fcfbe7aafde577ac1b769d" catalogXmlFile="DriverPackCatalog.xml" catalogXmlSha256="35660743847e1bf7ea0aa2cb5cf6512f9298f9c0f74dadeea94e34ff998107ff" />
+  <CatalogMetadata baseLocation="downloads.dell.com" version="2026.12.02" dateTime="2026-12-08T07:25:07" baseLocationAccessProtocols="HTTP FTP" schemaVersion="2.3" />
   <Items>
     <Item>
       <releaseId>2F5W2</releaseId>
