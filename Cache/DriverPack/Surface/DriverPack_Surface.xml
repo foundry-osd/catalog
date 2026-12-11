@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<SurfaceCatalog schemaVersion="1" generatedAtUtc="2026-12-10T17:22:32Z" category="DriverPack">
-  <Source catalogType="SupportArticle" uri="https://support.microsoft.com/en-us/surface/download-drivers-and-firmware-for-surface-09bb2e09-2a4b-cb69-0951-078a7739e120" catalogSha256="95111a99ed52f2b34e1aebaf53af2ca8bb1c955b4a9bd9f43517cfd7fe2e9994" name="Microsoft Surface Drivers and Firmware" />
+<SurfaceCatalog schemaVersion="1" generatedAtUtc="2026-12-11T18:46:02Z" category="DriverPack">
+  <Source catalogType="SupportArticle" catalogSha256="b0f947aaff460e4808745fa1e3597111af4da5f38241a42ca91d028852d5a5c6" uri="https://support.microsoft.com/en-us/surface/download-drivers-and-firmware-for-surface-09bb2e09-2a4b-cb69-0951-078a7739e120" name="Microsoft Surface Drivers and Firmware" />
   <CatalogMetadata articleGuid="09bb2e09-2a4b-cb69-0951-078a7739e120" />
   <Items>
     <Item>
@@ -304,33 +304,33 @@
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
-      <id>105609|SurfaceGo4_Win11_22631_26.101.11718.0.msi</id>
+      <id>105609|SurfaceGo4_Win11_26100_26.112.26448.0.msi</id>
       <model>Surface Go 4</model>
       <downloadTitle>Surface Go 4</downloadTitle>
       <packageId>105609</packageId>
       <downloadCenterUrl>https://www.microsoft.com/download/details.aspx?id=105609</downloadCenterUrl>
-      <downloadUrl>https://download.microsoft.com/download/92ba4c24-544a-4be5-9b07-f261ffc5a58b/SurfaceGo4_Win11_22631_26.101.11718.0.msi</downloadUrl>
-      <msiUrl>https://download.microsoft.com/download/92ba4c24-544a-4be5-9b07-f261ffc5a58b/SurfaceGo4_Win11_22631_26.101.11718.0.msi</msiUrl>
-      <fileName>SurfaceGo4_Win11_22631_26.101.11718.0.msi</fileName>
+      <downloadUrl>https://download.microsoft.com/download/92ba4c24-544a-4be5-9b07-f261ffc5a58b/SurfaceGo4_Win11_26100_26.112.26448.0.msi</downloadUrl>
+      <msiUrl>https://download.microsoft.com/download/92ba4c24-544a-4be5-9b07-f261ffc5a58b/SurfaceGo4_Win11_26100_26.112.26448.0.msi</msiUrl>
+      <fileName>SurfaceGo4_Win11_26100_26.112.26448.0.msi</fileName>
       <format>msi</format>
       <version>1</version>
-      <sizeBytes>926654464</sizeBytes>
-      <datePublished>2026-12-04</datePublished>
+      <sizeBytes>847310848</sizeBytes>
+      <datePublished>2026-12-10</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
-      <id>101974|SurfaceHub3_Hub2S_Win11_22631_26.073.33266.0.msi</id>
+      <id>101974|SurfaceHub3_Hub2S_Win11_26100_26.103.30162.0.msi</id>
       <model>Surface Hub 2S and Surface Hub 3</model>
       <downloadTitle>Drivers and Firmware for Windows 11 Pro and Enterprise OS on Surface Hub 2S and Surface Hub 3</downloadTitle>
       <packageId>101974</packageId>
       <downloadCenterUrl>https://www.microsoft.com/download/details.aspx?id=101974</downloadCenterUrl>
-      <downloadUrl>https://download.microsoft.com/download/e421ce83-c5a6-47a9-83a5-35ed280d6ef1/SurfaceHub3_Hub2S_Win11_22631_26.073.33266.0.msi</downloadUrl>
-      <msiUrl>https://download.microsoft.com/download/e421ce83-c5a6-47a9-83a5-35ed280d6ef1/SurfaceHub3_Hub2S_Win11_22631_26.073.33266.0.msi</msiUrl>
-      <fileName>SurfaceHub3_Hub2S_Win11_22631_26.073.33266.0.msi</fileName>
+      <downloadUrl>https://download.microsoft.com/download/e421ce83-c5a6-47a9-83a5-35ed280d6ef1/SurfaceHub3_Hub2S_Win11_26100_26.103.30162.0.msi</downloadUrl>
+      <msiUrl>https://download.microsoft.com/download/e421ce83-c5a6-47a9-83a5-35ed280d6ef1/SurfaceHub3_Hub2S_Win11_26100_26.103.30162.0.msi</msiUrl>
+      <fileName>SurfaceHub3_Hub2S_Win11_26100_26.103.30162.0.msi</fileName>
       <format>msi</format>
       <version>1</version>
-      <sizeBytes>1161416704</sizeBytes>
-      <datePublished>2026-12-04</datePublished>
+      <sizeBytes>1100484608</sizeBytes>
+      <datePublished>2026-12-10</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -378,18 +378,18 @@
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
-      <id>108876|SurfaceLaptop13in2ndEditionwithSnapdragon_Win11_28000_26.083.37733.0.msi</id>
+      <id>108876|SurfaceLaptop13in2ndEditionwithSnapdragon_Win11_28000_26.112.18141.0.msi</id>
       <model>Surface Laptop 13-inch 2nd Edition with Snapdragon</model>
       <downloadTitle>Surface Laptop 13-inch 2nd Edition with Snapdragon</downloadTitle>
       <packageId>108876</packageId>
       <downloadCenterUrl>https://www.microsoft.com/download/details.aspx?id=108876</downloadCenterUrl>
-      <downloadUrl>https://download.microsoft.com/download/30ff24b5-e65e-4fde-9c22-491e6ac81c16/SurfaceLaptop13in2ndEditionwithSnapdragon_Win11_28000_26.083.37733.0.msi</downloadUrl>
-      <msiUrl>https://download.microsoft.com/download/30ff24b5-e65e-4fde-9c22-491e6ac81c16/SurfaceLaptop13in2ndEditionwithSnapdragon_Win11_28000_26.083.37733.0.msi</msiUrl>
-      <fileName>SurfaceLaptop13in2ndEditionwithSnapdragon_Win11_28000_26.083.37733.0.msi</fileName>
+      <downloadUrl>https://download.microsoft.com/download/30ff24b5-e65e-4fde-9c22-491e6ac81c16/SurfaceLaptop13in2ndEditionwithSnapdragon_Win11_28000_26.112.18141.0.msi</downloadUrl>
+      <msiUrl>https://download.microsoft.com/download/30ff24b5-e65e-4fde-9c22-491e6ac81c16/SurfaceLaptop13in2ndEditionwithSnapdragon_Win11_28000_26.112.18141.0.msi</msiUrl>
+      <fileName>SurfaceLaptop13in2ndEditionwithSnapdragon_Win11_28000_26.112.18141.0.msi</fileName>
       <format>msi</format>
       <version>1</version>
-      <sizeBytes>687312896</sizeBytes>
-      <datePublished>2026-12-04</datePublished>
+      <sizeBytes>694329344</sizeBytes>
+      <datePublished>2026-12-10</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -826,18 +826,18 @@
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
-      <id>108877|SurfacePro12in2ndEditionwithSnapdragon_Win11_28000_26.083.37733.0.msi</id>
+      <id>108877|SurfacePro12in2ndEditionwithSnapdragon_Win11_28000_26.112.18133.0.msi</id>
       <model>Surface Pro 12-inch 2nd Edition with Snapdragon</model>
       <downloadTitle>Surface Pro 12-inch 2nd Edition with Snapdragon</downloadTitle>
       <packageId>108877</packageId>
       <downloadCenterUrl>https://www.microsoft.com/download/details.aspx?id=108877</downloadCenterUrl>
-      <downloadUrl>https://download.microsoft.com/download/3df31041-667b-4bf4-b99e-a2722059ab53/SurfacePro12in2ndEditionwithSnapdragon_Win11_28000_26.083.37733.0.msi</downloadUrl>
-      <msiUrl>https://download.microsoft.com/download/3df31041-667b-4bf4-b99e-a2722059ab53/SurfacePro12in2ndEditionwithSnapdragon_Win11_28000_26.083.37733.0.msi</msiUrl>
-      <fileName>SurfacePro12in2ndEditionwithSnapdragon_Win11_28000_26.083.37733.0.msi</fileName>
+      <downloadUrl>https://download.microsoft.com/download/3df31041-667b-4bf4-b99e-a2722059ab53/SurfacePro12in2ndEditionwithSnapdragon_Win11_28000_26.112.18133.0.msi</downloadUrl>
+      <msiUrl>https://download.microsoft.com/download/3df31041-667b-4bf4-b99e-a2722059ab53/SurfacePro12in2ndEditionwithSnapdragon_Win11_28000_26.112.18133.0.msi</msiUrl>
+      <fileName>SurfacePro12in2ndEditionwithSnapdragon_Win11_28000_26.112.18133.0.msi</fileName>
       <format>msi</format>
       <version>1</version>
-      <sizeBytes>808103936</sizeBytes>
-      <datePublished>2026-12-04</datePublished>
+      <sizeBytes>817278976</sizeBytes>
+      <datePublished>2026-12-10</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -1035,18 +1035,18 @@
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
-      <id>103503|SurfacePro8_Win11_22631_26.073.32221.0.msi</id>
+      <id>103503|SurfacePro8_Win11_26100_26.113.36653.0.msi</id>
       <model>Surface Pro 8</model>
       <downloadTitle>Surface Pro 8</downloadTitle>
       <packageId>103503</packageId>
       <downloadCenterUrl>https://www.microsoft.com/download/details.aspx?id=103503</downloadCenterUrl>
-      <downloadUrl>https://download.microsoft.com/download/6a5b8acd-9bb2-4813-8cdd-09f603f91ee5/SurfacePro8_Win11_22631_26.073.32221.0.msi</downloadUrl>
-      <msiUrl>https://download.microsoft.com/download/6a5b8acd-9bb2-4813-8cdd-09f603f91ee5/SurfacePro8_Win11_22631_26.073.32221.0.msi</msiUrl>
-      <fileName>SurfacePro8_Win11_22631_26.073.32221.0.msi</fileName>
+      <downloadUrl>https://download.microsoft.com/download/6a5b8acd-9bb2-4813-8cdd-09f603f91ee5/SurfacePro8_Win11_26100_26.113.36653.0.msi</downloadUrl>
+      <msiUrl>https://download.microsoft.com/download/6a5b8acd-9bb2-4813-8cdd-09f603f91ee5/SurfacePro8_Win11_26100_26.113.36653.0.msi</msiUrl>
+      <fileName>SurfacePro8_Win11_26100_26.113.36653.0.msi</fileName>
       <format>msi</format>
       <version>1</version>
-      <sizeBytes>1013727232</sizeBytes>
-      <datePublished>2026-12-04</datePublished>
+      <sizeBytes>926269440</sizeBytes>
+      <datePublished>2026-12-10</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
@@ -1095,33 +1095,18 @@
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
-      <id>108671|SurfacePro12withIntel_Win11_26100_26.063.29018.0.msi</id>
+      <id>108671|SurfacePro12withIntel_Win11_26100_26.103.33307.0.msi</id>
       <model>Surface Pro for Business 12th Edition with Intel</model>
       <downloadTitle>Surface Pro for Business 12th Edition with Intel</downloadTitle>
       <packageId>108671</packageId>
       <downloadCenterUrl>https://www.microsoft.com/download/details.aspx?id=108671</downloadCenterUrl>
-      <downloadUrl>https://download.microsoft.com/download/bb74a988-4bd8-42d7-8681-1c55f414c80b/SurfacePro12withIntel_Win11_26100_26.063.29018.0.msi</downloadUrl>
-      <msiUrl>https://download.microsoft.com/download/bb74a988-4bd8-42d7-8681-1c55f414c80b/SurfacePro12withIntel_Win11_26100_26.063.29018.0.msi</msiUrl>
-      <fileName>SurfacePro12withIntel_Win11_26100_26.063.29018.0.msi</fileName>
+      <downloadUrl>https://download.microsoft.com/download/bb74a988-4bd8-42d7-8681-1c55f414c80b/SurfacePro12withIntel_Win11_26100_26.103.33307.0.msi</downloadUrl>
+      <msiUrl>https://download.microsoft.com/download/bb74a988-4bd8-42d7-8681-1c55f414c80b/SurfacePro12withIntel_Win11_26100_26.103.33307.0.msi</msiUrl>
+      <fileName>SurfacePro12withIntel_Win11_26100_26.103.33307.0.msi</fileName>
       <format>msi</format>
       <version>1</version>
-      <sizeBytes>1120665600</sizeBytes>
-      <datePublished>2026-12-04</datePublished>
-      <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
-    </Item>
-    <Item>
-      <id>108671|SurfacePro12withIntel_Win11_26200_26.063.29031.0.msi</id>
-      <model>Surface Pro for Business 12th Edition with Intel</model>
-      <downloadTitle>Surface Pro for Business 12th Edition with Intel</downloadTitle>
-      <packageId>108671</packageId>
-      <downloadCenterUrl>https://www.microsoft.com/download/details.aspx?id=108671</downloadCenterUrl>
-      <downloadUrl>https://download.microsoft.com/download/bb74a988-4bd8-42d7-8681-1c55f414c80b/SurfacePro12withIntel_Win11_26200_26.063.29031.0.msi</downloadUrl>
-      <msiUrl>https://download.microsoft.com/download/bb74a988-4bd8-42d7-8681-1c55f414c80b/SurfacePro12withIntel_Win11_26200_26.063.29031.0.msi</msiUrl>
-      <fileName>SurfacePro12withIntel_Win11_26200_26.063.29031.0.msi</fileName>
-      <format>msi</format>
-      <version>1</version>
-      <sizeBytes>1120665600</sizeBytes>
-      <datePublished>2026-12-04</datePublished>
+      <sizeBytes>1412022272</sizeBytes>
+      <datePublished>2026-12-11</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
