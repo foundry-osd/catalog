@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
-<IntelCatalog generatedAtUtc="2026-12-11T18:46:12Z" itemCount="1">
-  <Metadata catalogUrl="https://www.catalog.update.microsoft.com/" description="Intel wireless driver CAB catalog from Microsoft Update Catalog for WinRE Wi-Fi supplementation." source="MicrosoftUpdateCatalog" updateId="34cf8ffa-450f-4dcd-bc20-35590c6d5e17" query="PCI\VEN_8086&amp;DEV_7E40" />
+<IntelCatalog generatedAtUtc="2026-12-12T17:27:49Z" itemCount="1">
+  <Metadata catalogUrl="https://www.catalog.update.microsoft.com/" description="Intel wireless driver CAB catalog from Microsoft Update Catalog for WinRE Wi-Fi supplementation." source="MicrosoftUpdateCatalog" updateId="e5e33251-fd75-407d-be7f-fe041e3daf8e" query="PCI\VEN_8086&amp;DEV_272B" />
   <Items>
     <Item>
       <id>intel-wireless-winre-x64</id>
       <packageId>intel-wireless-winre-x64</packageId>
       <name>Intel Wireless Wi-Fi Drivers from Microsoft Update Catalog</name>
-      <version>24.40.0.4</version>
-      <fileName>a855de7b-b2e8-4192-8bca-2d3c74dc8665_2a7b7fffc6bd37f5093c6a0261f9aea45ac475f4.cab</fileName>
-      <downloadUrl>https://catalog.s.download.windowsupdate.com/d/msdownload/update/driver/drvs/2026/04/a855de7b-b2e8-4192-8bca-2d3c74dc8665_2a7b7fffc6bd37f5093c6a0261f9aea45ac475f4.cab</downloadUrl>
+      <version>24.70.0.3</version>
+      <fileName>6be0cd42-ff38-4935-8303-c8a05b5d8537_504f637d63eec71ca35526881acfe2d672b2411c.cab</fileName>
+      <downloadUrl>https://catalog.s.download.windowsupdate.com/d/msdownload/update/driver/drvs/2026/08/6be0cd42-ff38-4935-8303-c8a05b5d8537_504f637d63eec71ca35526881acfe2d672b2411c.cab</downloadUrl>
       <format>cab</format>
       <packageRole>WifiSupplement</packageRole>
       <driverFamily>IntelWireless</driverFamily>
-      <releaseDate>2026-04-12</releaseDate>
+      <releaseDate>2026-07-28</releaseDate>
       <osName>WinPE</osName>
       <osReleaseId>11</osReleaseId>
       <osArchitecture>x64</osArchitecture>
-      <hashSHA256>4365da6d3ad51e942d5c091372536d2163dc3ca17fa5e389feedcb29ad5e339f</hashSHA256>
+      <hashSHA256>d3f562330f3068b70f467c1ac9d28d2e9f2c30af11c1a456f923e03e7bfacb28</hashSHA256>
     </Item>
   </Items>
 </IntelCatalog>

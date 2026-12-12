@@ -2,10 +2,10 @@
 
 | Metric | Value |
 | --- | --- |
-| Executed At (UTC) | 2026-12-11 18:46:32 UTC |
+| Executed At (UTC) | 2026-12-12 17:27:59 UTC |
 | Category | WinPE |
 | Status | SUCCESS |
 | Items | 5 |
 | Catalog Version | 2026.12.02 |
-| Duration (Seconds) | 15 |
-| SHA256 XML | caa4966d1497b7be6b730a0070373305e8ac88be267185157c385f31959c9df7 |
+| Duration (Seconds) | 10 |
+| SHA256 XML | 7ce95428f8437e4f73f292e7e2c790c5513fd6b51559df9b2697824ff9dc8075 |
