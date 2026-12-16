@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<OperatingSystemCatalog schemaVersion="4" generatedAtUtc="2026-12-15T22:18:07Z">
+<OperatingSystemCatalog schemaVersion="4" generatedAtUtc="2026-12-16T13:48:02Z">
   <Source name="Foundry Automated OS Catalog Generation" directory="Microsoft" />
   <Sources>
     <Source id="Win11_26H2_26300.10251_20261209" windowsMajor="11" releaseId="26H2" build="26300.10251" buildMajor="26300" buildUbr="10251" mediaDate="2026-12-09" sourceFile="Microsoft/Win11_26H2_26300.10251_20261209.xml" sourceXmlSha256="e54c297e25b5501bf717830b98e283e38b725b978373f4db2194e174124f85d2" itemCount="1978" />

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<DriverPackCatalog schemaVersion="1" generatedAtUtc="2026-12-15T22:20:05Z" totalItems="8795" category="DriverPack">
+<DriverPackCatalog schemaVersion="1" generatedAtUtc="2026-12-16T13:49:45Z" totalItems="8795" category="DriverPack">
   <Metadata name="Foundry Unified DriverPack Catalog" description="Normalized DriverPack catalog containing driver packs from Dell, HP, Lenovo, Microsoft, and Intel" />
   <Sources>
     <Source manufacturer="Dell" catalogUrl="https://downloads.dell.com/catalog/DriverPackCatalog.cab" lastUpdated="2026-12-07T00:00:00Z" itemCount="1442" />
@@ -61918,11 +61918,11 @@
       </Models>
       <OsInfo name="Windows 11" releaseId="24H2" build="26100" architecture="x64" />
     </DriverPack>
-    <DriverPack id="104680|SurfacePro9_Win11_22631_26.091.15297.0.msi" packageId="104680" manufacturer="Microsoft" name="SurfacePro9_Win11_22631_26.091.15297.0.msi" version="1" fileName="SurfacePro9_Win11_22631_26.091.15297.0.msi" downloadUrl="https://download.microsoft.com/download/9a27d0e5-cbce-4933-8fc6-ec5fe5315c69/SurfacePro9_Win11_22631_26.091.15297.0.msi" sizeBytes="898347008" format="msi" type="Win" packageRole="BaseDriverPack" releaseDate="2026-12-04">
+    <DriverPack id="104680|SurfacePro9_Win11_26100_26.113.38064.0.msi" packageId="104680" manufacturer="Microsoft" name="SurfacePro9_Win11_26100_26.113.38064.0.msi" version="1" fileName="SurfacePro9_Win11_26100_26.113.38064.0.msi" downloadUrl="https://download.microsoft.com/download/9a27d0e5-cbce-4933-8fc6-ec5fe5315c69/SurfacePro9_Win11_26100_26.113.38064.0.msi" sizeBytes="900227072" format="msi" type="Win" packageRole="BaseDriverPack" releaseDate="2026-12-15">
       <Models>
         <Model name="Surface Pro 9 with Intel" />
       </Models>
-      <OsInfo name="Windows 11" build="22631" architecture="x64" />
+      <OsInfo name="Windows 11" releaseId="24H2" build="26100" architecture="x64" />
     </DriverPack>
     <DriverPack id="105941|SurfacePro9-5G_Win11_22631_26.062.19189.0.msi" packageId="105941" manufacturer="Microsoft" name="SurfacePro9-5G_Win11_22631_26.062.19189.0.msi" version="1" fileName="SurfacePro9-5G_Win11_22631_26.062.19189.0.msi" downloadUrl="https://download.microsoft.com/download/9ba185b4-fd54-44da-9c54-adb8b2bc6c09/SurfacePro9-5G_Win11_22631_26.062.19189.0.msi" sizeBytes="404353024" format="msi" type="Win" packageRole="BaseDriverPack" releaseDate="2026-12-04">
       <Models>

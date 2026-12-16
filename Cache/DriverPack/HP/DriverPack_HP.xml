@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<HPCatalog schemaVersion="1" generatedAtUtc="2026-12-15T22:18:25Z" category="DriverPack">
-  <Source extractedSha256="eacc7912423482107ddc1416fb4048a6f77a32f8fe2b819bc926560809d44528" extractedFile="HPClientDriverPackCatalog.xml" platformListExtractedSha256="877df6b95f4badd4e6b6a1eef4380c62327ebff8714c45a74351b446180aeed2" platformListCatalogSha256="48cc59a3c61631605c085fe9d54f21a057ea3c32d9da424a545380dace7bcf35" platformListExtractedFile="platformList.xml" platformListUri="https://ftp.hp.com/pub/caps-softpaq/cmit/imagepal/ref/platformList.cab" catalogType="DriverPackCatalogCab" uri="https://hpia.hpcloud.hp.com/downloads/driverpackcatalog/HPClientDriverPackCatalog.cab" name="HP Client DriverPack Catalog" catalogSha256="4dbede4c61a3e1874a4faa7f19a76755cbced5b58680e6a3676a6c162db5e79b" />
-  <CatalogMetadata dateReleased="2026-12-04" toolVersion="1.2.20.0" schemaVersion="1.0.0.0" />
+<HPCatalog schemaVersion="1" generatedAtUtc="2026-12-16T13:48:10Z" category="DriverPack">
+  <Source catalogSha256="4dbede4c61a3e1874a4faa7f19a76755cbced5b58680e6a3676a6c162db5e79b" extractedFile="HPClientDriverPackCatalog.xml" platformListExtractedFile="platformList.xml" catalogType="DriverPackCatalogCab" extractedSha256="eacc7912423482107ddc1416fb4048a6f77a32f8fe2b819bc926560809d44528" platformListUri="https://ftp.hp.com/pub/caps-softpaq/cmit/imagepal/ref/platformList.cab" platformListCatalogSha256="48cc59a3c61631605c085fe9d54f21a057ea3c32d9da424a545380dace7bcf35" name="HP Client DriverPack Catalog" uri="https://hpia.hpcloud.hp.com/downloads/driverpackcatalog/HPClientDriverPackCatalog.cab" platformListExtractedSha256="877df6b95f4badd4e6b6a1eef4380c62327ebff8714c45a74351b446180aeed2" />
+  <CatalogMetadata toolVersion="1.2.20.0" schemaVersion="1.0.0.0" dateReleased="2026-12-04" />
   <Items>
     <Item>
       <id>2100314059|874d,874e|4263|sp123503</id>

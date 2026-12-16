@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<SurfaceCatalog schemaVersion="1" generatedAtUtc="2026-12-15T22:18:05Z" category="DriverPack">
-  <Source name="Microsoft Surface Drivers and Firmware" catalogSha256="079e1e5b6973d1cbc5b97a4966390c4a36d2acd6f8919c3347e095055b19b0b7" uri="https://support.microsoft.com/en-us/surface/download-drivers-and-firmware-for-surface-09bb2e09-2a4b-cb69-0951-078a7739e120" catalogType="SupportArticle" />
+<SurfaceCatalog schemaVersion="1" generatedAtUtc="2026-12-16T13:47:56Z" category="DriverPack">
+  <Source name="Microsoft Surface Drivers and Firmware" catalogSha256="7d754ebbe20c37b6ef2fd8b85c223a138ebe5d523ea127a8c3e19b7c3c31c93d" uri="https://support.microsoft.com/en-us/surface/download-drivers-and-firmware-for-surface-09bb2e09-2a4b-cb69-0951-078a7739e120" catalogType="SupportArticle" />
   <CatalogMetadata articleGuid="09bb2e09-2a4b-cb69-0951-078a7739e120" />
   <Items>
     <Item>
@@ -1065,18 +1065,18 @@
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
-      <id>104680|SurfacePro9_Win11_22631_26.091.15297.0.msi</id>
+      <id>104680|SurfacePro9_Win11_26100_26.113.38064.0.msi</id>
       <model>Surface Pro 9 with Intel</model>
       <downloadTitle>Surface Pro 9 with Intel</downloadTitle>
       <packageId>104680</packageId>
       <downloadCenterUrl>https://www.microsoft.com/download/details.aspx?id=104680</downloadCenterUrl>
-      <downloadUrl>https://download.microsoft.com/download/9a27d0e5-cbce-4933-8fc6-ec5fe5315c69/SurfacePro9_Win11_22631_26.091.15297.0.msi</downloadUrl>
-      <msiUrl>https://download.microsoft.com/download/9a27d0e5-cbce-4933-8fc6-ec5fe5315c69/SurfacePro9_Win11_22631_26.091.15297.0.msi</msiUrl>
-      <fileName>SurfacePro9_Win11_22631_26.091.15297.0.msi</fileName>
+      <downloadUrl>https://download.microsoft.com/download/9a27d0e5-cbce-4933-8fc6-ec5fe5315c69/SurfacePro9_Win11_26100_26.113.38064.0.msi</downloadUrl>
+      <msiUrl>https://download.microsoft.com/download/9a27d0e5-cbce-4933-8fc6-ec5fe5315c69/SurfacePro9_Win11_26100_26.113.38064.0.msi</msiUrl>
+      <fileName>SurfacePro9_Win11_26100_26.113.38064.0.msi</fileName>
       <format>msi</format>
       <version>1</version>
-      <sizeBytes>898347008</sizeBytes>
-      <datePublished>2026-12-04</datePublished>
+      <sizeBytes>900227072</sizeBytes>
+      <datePublished>2026-12-15</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>

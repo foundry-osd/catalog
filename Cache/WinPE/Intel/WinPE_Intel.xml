@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<IntelCatalog generatedAtUtc="2026-12-15T22:18:07Z" itemCount="1">
+<IntelCatalog generatedAtUtc="2026-12-16T13:48:07Z" itemCount="1">
   <Metadata catalogUrl="https://www.catalog.update.microsoft.com/" description="Intel wireless driver CAB catalog from Microsoft Update Catalog for WinRE Wi-Fi supplementation." source="MicrosoftUpdateCatalog" updateId="e5e33251-fd75-407d-be7f-fe041e3daf8e" query="PCI\VEN_8086&amp;DEV_272B" />
   <Items>
     <Item>
