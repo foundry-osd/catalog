@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LenovoCatalog schemaVersion="1" generatedAtUtc="2026-12-16T13:47:58Z" category="DriverPack">
-  <Source catalogType="DriverPackCatalogXml" name="Lenovo DriverPack Catalog V2" uri="https://download.lenovo.com/cdrt/td/catalogv2.xml" catalogSha256="f2a619e8a952f17d159960bebfa65cefaf6dcee44632a112146ebd86336dfbf9" />
-  <CatalogMetadata modelCount="513" catalogVersion="1.0" />
+<LenovoCatalog schemaVersion="1" generatedAtUtc="2026-12-17T08:58:51Z" category="DriverPack">
+  <Source catalogType="DriverPackCatalogXml" catalogSha256="f2a619e8a952f17d159960bebfa65cefaf6dcee44632a112146ebd86336dfbf9" name="Lenovo DriverPack Catalog V2" uri="https://download.lenovo.com/cdrt/td/catalogv2.xml" />
+  <CatalogMetadata catalogVersion="1.0" modelCount="513" />
   <Items>
     <Item>
       <id>ThinkCentre M625Q|win10|1809|tc_m625q_w1064_1809_20190305.exe</id>
