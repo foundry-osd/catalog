@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LenovoCatalog schemaVersion="1" generatedAtUtc="2026-12-17T08:58:51Z" category="DriverPack">
-  <Source catalogType="DriverPackCatalogXml" catalogSha256="f2a619e8a952f17d159960bebfa65cefaf6dcee44632a112146ebd86336dfbf9" name="Lenovo DriverPack Catalog V2" uri="https://download.lenovo.com/cdrt/td/catalogv2.xml" />
-  <CatalogMetadata catalogVersion="1.0" modelCount="513" />
+<LenovoCatalog schemaVersion="1" generatedAtUtc="2026-12-18T08:56:53Z" category="DriverPack">
+  <Source catalogSha256="e9fbb97af435a27db6b4626944e0db3f81048269c0c84436af4e8a0ac85f42b0" catalogType="DriverPackCatalogXml" uri="https://download.lenovo.com/cdrt/td/catalogv2.xml" name="Lenovo DriverPack Catalog V2" />
+  <CatalogMetadata modelCount="513" catalogVersion="1.0" />
   <Items>
     <Item>
       <id>ThinkCentre M625Q|win10|1809|tc_m625q_w1064_1809_20190305.exe</id>
@@ -39370,8 +39370,8 @@
     <Item>
       <id>ThinkStation PX|win10|21H2|ts_px_w1064_21h2_202410.exe</id>
       <model>ThinkStation PX</model>
-      <machineTypes>30EU,30EV,30EW,30EY,30H3</machineTypes>
-      <machineTypeCount>5</machineTypeCount>
+      <machineTypes>30EU,30EV,30EW,30EY</machineTypes>
+      <machineTypeCount>4</machineTypeCount>
       <os>win10</os>
       <osVersion>21H2</osVersion>
       <releaseDate>2026-08-10</releaseDate>
@@ -39383,8 +39383,8 @@
     <Item>
       <id>ThinkStation PX|win10|22H2|ts_p7_intel_p5_intel_px_w1064_22h2_202607.exe</id>
       <model>ThinkStation PX</model>
-      <machineTypes>30EU,30EV,30EW,30EY,30H3</machineTypes>
-      <machineTypeCount>5</machineTypeCount>
+      <machineTypes>30EU,30EV,30EW,30EY</machineTypes>
+      <machineTypeCount>4</machineTypeCount>
       <os>win10</os>
       <osVersion>22H2</osVersion>
       <releaseDate>2026-08-10</releaseDate>
@@ -39396,8 +39396,8 @@
     <Item>
       <id>ThinkStation PX|win11|21H2|ts_px_w1164_21h2_202405.exe</id>
       <model>ThinkStation PX</model>
-      <machineTypes>30EU,30EV,30EW,30EY,30H3</machineTypes>
-      <machineTypeCount>5</machineTypeCount>
+      <machineTypes>30EU,30EV,30EW,30EY</machineTypes>
+      <machineTypeCount>4</machineTypeCount>
       <os>win11</os>
       <osVersion>21H2</osVersion>
       <releaseDate>2026-08-10</releaseDate>
@@ -39409,8 +39409,8 @@
     <Item>
       <id>ThinkStation PX|win11|22H2|ts_px_w1164_22h2_or_later_202504.exe</id>
       <model>ThinkStation PX</model>
-      <machineTypes>30EU,30EV,30EW,30EY,30H3</machineTypes>
-      <machineTypeCount>5</machineTypeCount>
+      <machineTypes>30EU,30EV,30EW,30EY</machineTypes>
+      <machineTypeCount>4</machineTypeCount>
       <os>win11</os>
       <osVersion>22H2</osVersion>
       <releaseDate>2026-08-10</releaseDate>
@@ -39422,8 +39422,8 @@
     <Item>
       <id>ThinkStation PX|win11|23H2|ts_px_w1164_22h2_or_later_202504.exe</id>
       <model>ThinkStation PX</model>
-      <machineTypes>30EU,30EV,30EW,30EY,30H3</machineTypes>
-      <machineTypeCount>5</machineTypeCount>
+      <machineTypes>30EU,30EV,30EW,30EY</machineTypes>
+      <machineTypeCount>4</machineTypeCount>
       <os>win11</os>
       <osVersion>23H2</osVersion>
       <releaseDate>2026-08-10</releaseDate>
@@ -39435,8 +39435,8 @@
     <Item>
       <id>ThinkStation PX|win11|24H2|ts_px_p7_intel_p5_w11_24h2_202607.exe</id>
       <model>ThinkStation PX</model>
-      <machineTypes>30EU,30EV,30EW,30EY,30H3</machineTypes>
-      <machineTypeCount>5</machineTypeCount>
+      <machineTypes>30EU,30EV,30EW,30EY</machineTypes>
+      <machineTypeCount>4</machineTypeCount>
       <os>win11</os>
       <osVersion>24H2</osVersion>
       <releaseDate>2026-08-10</releaseDate>
@@ -39448,8 +39448,8 @@
     <Item>
       <id>ThinkStation PX|win11|25H2|ts_px_p7_intel_p5_w11_25h2_202607.exe</id>
       <model>ThinkStation PX</model>
-      <machineTypes>30EU,30EV,30EW,30EY,30H3</machineTypes>
-      <machineTypeCount>5</machineTypeCount>
+      <machineTypes>30EU,30EV,30EW,30EY</machineTypes>
+      <machineTypeCount>4</machineTypeCount>
       <os>win11</os>
       <osVersion>25H2</osVersion>
       <releaseDate>2026-08-10</releaseDate>

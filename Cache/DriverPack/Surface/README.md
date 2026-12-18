@@ -2,10 +2,10 @@
 
 | Metric | Value |
 | --- | --- |
-| Executed At (UTC) | 2026-12-17 08:58:52 UTC |
+| Executed At (UTC) | 2026-12-18 08:56:54 UTC |
 | Category | DriverPack |
 | Status | SUCCESS |
 | Items | 86 |
 | Last Published |  |
-| Duration (Seconds) | 24 |
-| SHA256 XML | 44f6e288c16677104e574a7036486dc3c4a4403dd03570ade0eb9c10d3173c86 |
+| Duration (Seconds) | 20 |
+| SHA256 XML | e98b27ab8429d4bf43d39968de8945b910d375ee735558320f6d2a7566dad32d |
