@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<SurfaceCatalog schemaVersion="1" generatedAtUtc="2026-12-22T09:38:43Z" category="DriverPack">
-  <Source name="Microsoft Surface Drivers and Firmware" catalogSha256="f696fef9c125f5aaeca08e7768d1bb49b3582d0ea453ce00d54d8b758c9a5cc4" catalogType="SupportArticle" uri="https://support.microsoft.com/en-us/surface/download-drivers-and-firmware-for-surface-09bb2e09-2a4b-cb69-0951-078a7739e120" />
+<SurfaceCatalog schemaVersion="1" generatedAtUtc="2026-12-23T09:16:17Z" category="DriverPack">
+  <Source catalogSha256="b50ee987893aa18863f930de615acc08016e4c1dcf8397094ceee1f836500f4b" name="Microsoft Surface Drivers and Firmware" uri="https://support.microsoft.com/en-us/surface/download-drivers-and-firmware-for-surface-09bb2e09-2a4b-cb69-0951-078a7739e120" catalogType="SupportArticle" />
   <CatalogMetadata articleGuid="09bb2e09-2a4b-cb69-0951-078a7739e120" />
   <Items>
     <Item>
@@ -1081,18 +1081,18 @@
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
-      <id>108013|SurfacePro11withIntel_Win11_22631_26.093.32557.0.msi</id>
+      <id>108013|SurfacePro11withIntel_Win11_26100_26.112.24999.0.msi</id>
       <model>Surface Pro for Business 11th Edition with Intel</model>
       <downloadTitle>Surface Pro for Business 11th Edition with Intel</downloadTitle>
       <packageId>108013</packageId>
       <downloadCenterUrl>https://www.microsoft.com/download/details.aspx?id=108013</downloadCenterUrl>
-      <downloadUrl>https://download.microsoft.com/download/c26c62fe-da4b-41d1-b276-c855751c247c/SurfacePro11withIntel_Win11_22631_26.093.32557.0.msi</downloadUrl>
-      <msiUrl>https://download.microsoft.com/download/c26c62fe-da4b-41d1-b276-c855751c247c/SurfacePro11withIntel_Win11_22631_26.093.32557.0.msi</msiUrl>
-      <fileName>SurfacePro11withIntel_Win11_22631_26.093.32557.0.msi</fileName>
+      <downloadUrl>https://download.microsoft.com/download/c26c62fe-da4b-41d1-b276-c855751c247c/SurfacePro11withIntel_Win11_26100_26.112.24999.0.msi</downloadUrl>
+      <msiUrl>https://download.microsoft.com/download/c26c62fe-da4b-41d1-b276-c855751c247c/SurfacePro11withIntel_Win11_26100_26.112.24999.0.msi</msiUrl>
+      <fileName>SurfacePro11withIntel_Win11_26100_26.112.24999.0.msi</fileName>
       <format>msi</format>
       <version>1.0</version>
-      <sizeBytes>923975680</sizeBytes>
-      <datePublished>2026-12-04</datePublished>
+      <sizeBytes>923979776</sizeBytes>
+      <datePublished>2026-12-23</datePublished>
       <supportedOperatingSystems>Windows 11</supportedOperatingSystems>
     </Item>
     <Item>
