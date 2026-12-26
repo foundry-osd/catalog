@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<DellCatalog schemaVersion="1" generatedAtUtc="2026-12-25T09:37:35Z" category="DriverPack">
-  <Source catalogXmlSha256="82847294273ca292bc8643036f7203af170199bcd99c7c0793de5f49cd037a45" catalogCabSha256="73ca77286fe5833d8114163b3efcf256154513bd1c1348f42b5849bb9a519e9e" catalogXmlFile="DriverPackCatalog.xml" catalogCabUri="https://downloads.dell.com/catalog/DriverPackCatalog.cab" name="Dell Driver Pack Catalog" />
-  <CatalogMetadata dateTime="2026-12-23T04:14:30" baseLocation="downloads.dell.com" baseLocationAccessProtocols="HTTP FTP" schemaVersion="2.3" version="2026.12.04" />
+<DellCatalog schemaVersion="1" generatedAtUtc="2026-12-26T09:10:49Z" category="DriverPack">
+  <Source catalogCabSha256="73ca77286fe5833d8114163b3efcf256154513bd1c1348f42b5849bb9a519e9e" catalogXmlFile="DriverPackCatalog.xml" name="Dell Driver Pack Catalog" catalogXmlSha256="82847294273ca292bc8643036f7203af170199bcd99c7c0793de5f49cd037a45" catalogCabUri="https://downloads.dell.com/catalog/DriverPackCatalog.cab" />
+  <CatalogMetadata version="2026.12.04" dateTime="2026-12-23T04:14:30" baseLocation="downloads.dell.com" schemaVersion="2.3" baseLocationAccessProtocols="HTTP FTP" />
   <Items>
     <Item>
       <releaseId>001T5</releaseId>

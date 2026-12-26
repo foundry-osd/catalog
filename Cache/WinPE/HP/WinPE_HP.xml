@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<HPCatalog schemaVersion="1" generatedAtUtc="2026-12-25T09:37:28Z" category="WinPE">
-  <Source catalogSha256="0b4d437d1acd25f07924954d6403e54f141c6e5bd2247dc1c01f9db2af2e8fe2" name="HP WinPE DriverPack Page" uri="https://ftp.ext.hp.com/pub/caps-softpaq/cmit/HP_WinPE_DriverPack.html" catalogType="WinPEHtmlPage" />
-  <CatalogMetadata toolVersion="1.2.20.0" dateReleased="2026-12-16" schemaVersion="1.0.0.0" />
+<HPCatalog schemaVersion="1" generatedAtUtc="2026-12-26T09:10:52Z" category="WinPE">
+  <Source catalogType="WinPEHtmlPage" catalogSha256="0b4d437d1acd25f07924954d6403e54f141c6e5bd2247dc1c01f9db2af2e8fe2" uri="https://ftp.ext.hp.com/pub/caps-softpaq/cmit/HP_WinPE_DriverPack.html" name="HP WinPE DriverPack Page" />
+  <CatalogMetadata schemaVersion="1.0.0.0" toolVersion="1.2.20.0" dateReleased="2026-12-16" />
   <Items>
     <Item>
       <id>sp165773</id>
