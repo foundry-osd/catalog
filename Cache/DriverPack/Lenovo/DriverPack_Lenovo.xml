@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LenovoCatalog schemaVersion="1" generatedAtUtc="2026-12-26T09:10:40Z" category="DriverPack">
-  <Source catalogSha256="e9fbb97af435a27db6b4626944e0db3f81048269c0c84436af4e8a0ac85f42b0" uri="https://download.lenovo.com/cdrt/td/catalogv2.xml" catalogType="DriverPackCatalogXml" name="Lenovo DriverPack Catalog V2" />
+<LenovoCatalog schemaVersion="1" generatedAtUtc="2026-12-27T09:33:37Z" category="DriverPack">
+  <Source uri="https://download.lenovo.com/cdrt/td/catalogv2.xml" catalogSha256="e9fbb97af435a27db6b4626944e0db3f81048269c0c84436af4e8a0ac85f42b0" name="Lenovo DriverPack Catalog V2" catalogType="DriverPackCatalogXml" />
   <CatalogMetadata catalogVersion="1.0" modelCount="513" />
   <Items>
     <Item>
