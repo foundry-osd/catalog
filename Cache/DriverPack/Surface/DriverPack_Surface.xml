@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<SurfaceCatalog schemaVersion="1" generatedAtUtc="2026-12-27T09:33:39Z" category="DriverPack">
-  <Source uri="https://support.microsoft.com/en-us/surface/download-drivers-and-firmware-for-surface-09bb2e09-2a4b-cb69-0951-078a7739e120" name="Microsoft Surface Drivers and Firmware" catalogType="SupportArticle" catalogSha256="8c933c7d843e23df06738788354f16355dde032eba4154de78d728408cc5a9b4" />
+<SurfaceCatalog schemaVersion="1" generatedAtUtc="2026-12-28T10:29:53Z" category="DriverPack">
+  <Source name="Microsoft Surface Drivers and Firmware" catalogSha256="78086fcbf6cd3deb30253e20119064c05f93239f5b5202d6ebc759786f79e4e6" catalogType="SupportArticle" uri="https://support.microsoft.com/en-us/surface/download-drivers-and-firmware-for-surface-09bb2e09-2a4b-cb69-0951-078a7739e120" />
   <CatalogMetadata articleGuid="09bb2e09-2a4b-cb69-0951-078a7739e120" />
   <Items>
     <Item>
